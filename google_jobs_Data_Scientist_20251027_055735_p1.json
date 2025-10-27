@@ -1,0 +1,1187 @@
+{
+  "search_metadata": {
+    "id": "68ff420d8c8a7eef7aa7fc44",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/3f3c7b28aa62d1c4/68ff420d8c8a7eef7aa7fc44.json",
+    "created_at": "2025-10-27 09:57:33 UTC",
+    "processed_at": "2025-10-27 09:57:33 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=Data+Scientist&uule=w+CAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz&hl=en&udm=8",
+    "raw_html_file": "https://serpapi.com/searches/3f3c7b28aa62d1c4/68ff420d8c8a7eef7aa7fc44.html",
+    "total_time_taken": 1.21
+  },
+  "search_parameters": {
+    "q": "Data Scientist",
+    "engine": "google_jobs",
+    "uule": "w+CAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz",
+    "google_domain": "google.com",
+    "hl": "en"
+  },
+  "filters": [
+    {
+      "name": "Remote",
+      "parameters": {
+        "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzq6heqnsUL7lrcsKTtMa0j-uxj_wjNY_jVpef2nLtNhIQbmp89xyaKsltmumqMssXQrhFJ2oWFoHuXw8TFCG9LnlhwL0h2Bn55-70Kpy66loaCvR71iEEp-yFWPDEcOctzYf4PEknhVTA8g3895Sb1sXI69s",
+        "q": "Data Scientist remote"
+      },
+      "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+remote&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzq6heqnsUL7lrcsKTtMa0j-uxj_wjNY_jVpef2nLtNhIQbmp89xyaKsltmumqMssXQrhFJ2oWFoHuXw8TFCG9LnlhwL0h2Bn55-70Kpy66loaCvR71iEEp-yFWPDEcOctzYf4PEknhVTA8g3895Sb1sXI69s&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQxKsJKAB6BAgTEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+remote&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzq6heqnsUL7lrcsKTtMa0j-uxj_wjNY_jVpef2nLtNhIQbmp89xyaKsltmumqMssXQrhFJ2oWFoHuXw8TFCG9LnlhwL0h2Bn55-70Kpy66loaCvR71iEEp-yFWPDEcOctzYf4PEknhVTA8g3895Sb1sXI69s&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+    },
+    {
+      "name": "No degree",
+      "parameters": {
+        "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzCs7ze4yQ11CnVRYKOz6Dpe1qgXmpxT5pjY84dfCZDZLGkuuHMJBNT6fWp8R7-q7UiIhgpcLAg_jeHQcmFbfxe9mCLOLrN8S-GXhD7y6C5_gkvG3mjCqcXNNtRWrVON-xeZk2jQSAcfbJO3A5jkQmbaYmw10",
+        "q": "Data Scientist no degree"
+      },
+      "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+no+degree&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzCs7ze4yQ11CnVRYKOz6Dpe1qgXmpxT5pjY84dfCZDZLGkuuHMJBNT6fWp8R7-q7UiIhgpcLAg_jeHQcmFbfxe9mCLOLrN8S-GXhD7y6C5_gkvG3mjCqcXNNtRWrVON-xeZk2jQSAcfbJO3A5jkQmbaYmw10&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQxKsJKAF6BAgVEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+no+degree&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzCs7ze4yQ11CnVRYKOz6Dpe1qgXmpxT5pjY84dfCZDZLGkuuHMJBNT6fWp8R7-q7UiIhgpcLAg_jeHQcmFbfxe9mCLOLrN8S-GXhD7y6C5_gkvG3mjCqcXNNtRWrVON-xeZk2jQSAcfbJO3A5jkQmbaYmw10&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+    },
+    {
+      "name": "No degree",
+      "parameters": {
+        "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzCs7ze4yQ11CnVRYKOz6Dpe1qgXmpxT5pjY84dfCZDZLGkuuHMJBNT6fWp8R7-q7UiIhgpcLAg_jeHQcmFbfxe9mCLOLrN8S-GXhD7y6C5_gkvG3mjCqcXNNtRWrVON-xeZk2jQSAcfbJO3A5jkQmbaYmw10",
+        "q": "Data Scientist no degree"
+      },
+      "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+no+degree&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzCs7ze4yQ11CnVRYKOz6Dpe1qgXmpxT5pjY84dfCZDZLGkuuHMJBNT6fWp8R7-q7UiIhgpcLAg_jeHQcmFbfxe9mCLOLrN8S-GXhD7y6C5_gkvG3mjCqcXNNtRWrVON-xeZk2jQSAcfbJO3A5jkQmbaYmw10&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQxKsJKAJ6BAgUEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+no+degree&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzCs7ze4yQ11CnVRYKOz6Dpe1qgXmpxT5pjY84dfCZDZLGkuuHMJBNT6fWp8R7-q7UiIhgpcLAg_jeHQcmFbfxe9mCLOLrN8S-GXhD7y6C5_gkvG3mjCqcXNNtRWrVON-xeZk2jQSAcfbJO3A5jkQmbaYmw10&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+    },
+    {
+      "name": "Remote",
+      "parameters": {
+        "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzq6heqnsUL7lrcsKTtMa0j-uxj_wjNY_jVpef2nLtNhIQbmp89xyaKsltmumqMssXQrhFJ2oWFoHuXw8TFCG9LnlhwL0h2Bn55-70Kpy66loaCvR71iEEp-yFWPDEcOctzYf4PEknhVTA8g3895Sb1sXI69s",
+        "q": "Data Scientist remote"
+      },
+      "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+remote&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzq6heqnsUL7lrcsKTtMa0j-uxj_wjNY_jVpef2nLtNhIQbmp89xyaKsltmumqMssXQrhFJ2oWFoHuXw8TFCG9LnlhwL0h2Bn55-70Kpy66loaCvR71iEEp-yFWPDEcOctzYf4PEknhVTA8g3895Sb1sXI69s&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQxKsJKAN6BAgWEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+remote&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzq6heqnsUL7lrcsKTtMa0j-uxj_wjNY_jVpef2nLtNhIQbmp89xyaKsltmumqMssXQrhFJ2oWFoHuXw8TFCG9LnlhwL0h2Bn55-70Kpy66loaCvR71iEEp-yFWPDEcOctzYf4PEknhVTA8g3895Sb1sXI69s&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLnWFzgFWnK_Cpmt8bGrAkGBSEpABtjZkznuigbHKeeiWB83_MBCa9QlFk8hQhncT_zIbO4_KsF6gPLwIEiirWwZaAdInFOpwJYmTMNyJ3MR77VARjE3ard8912DSDW0qdauJdWtEOq7MhSRBHMLB3hJ8oBthgr0oytLOO2T0lNgAsPiq2mNycSnAwEHIffiJcICUKzB0pU9E9fKUgV0-LzhvLHtoeEWC3yPvW1j4aOL7k6mm-JFEeAWYJt0gmJ7Y9j8q5VxGbRJNfwHOjVAY_MxRR9XzQ",
+            "q": "Data Scientist full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+full+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLnWFzgFWnK_Cpmt8bGrAkGBSEpABtjZkznuigbHKeeiWB83_MBCa9QlFk8hQhncT_zIbO4_KsF6gPLwIEiirWwZaAdInFOpwJYmTMNyJ3MR77VARjE3ard8912DSDW0qdauJdWtEOq7MhSRBHMLB3hJ8oBthgr0oytLOO2T0lNgAsPiq2mNycSnAwEHIffiJcICUKzB0pU9E9fKUgV0-LzhvLHtoeEWC3yPvW1j4aOL7k6mm-JFEeAWYJt0gmJ7Y9j8q5VxGbRJNfwHOjVAY_MxRR9XzQ&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQIGBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+full+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLnWFzgFWnK_Cpmt8bGrAkGBSEpABtjZkznuigbHKeeiWB83_MBCa9QlFk8hQhncT_zIbO4_KsF6gPLwIEiirWwZaAdInFOpwJYmTMNyJ3MR77VARjE3ard8912DSDW0qdauJdWtEOq7MhSRBHMLB3hJ8oBthgr0oytLOO2T0lNgAsPiq2mNycSnAwEHIffiJcICUKzB0pU9E9fKUgV0-LzhvLHtoeEWC3yPvW1j4aOL7k6mm-JFEeAWYJt0gmJ7Y9j8q5VxGbRJNfwHOjVAY_MxRR9XzQ&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLkciqejQHkC68Q9M4vIFGYyDsXiJpvrZnMCn9Sn1k5dyYxOb2Jt2wzAMHoAe5BkzvGf4yzxEjXWs833p-jgpYUJYjqjobkhwpHT3_NTF5P8y-lt7Ak870mJIIs4osjDduAW-7MvE9RVDLPYJO4IrOdFS2HC2e7j1RIXLXj-nyWCXQBcWslp-TlU_rocZXmtMWfDlSiZJ3DeNlpoXkiAfNZtbZQVvhvXP4kYXq6sGr9YeyWJRfq4JjuE0WTsIJfR7Q7-oRPWB0ARrhXSS-m_KnteASdKJA",
+            "q": "Data Scientist part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+part+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLkciqejQHkC68Q9M4vIFGYyDsXiJpvrZnMCn9Sn1k5dyYxOb2Jt2wzAMHoAe5BkzvGf4yzxEjXWs833p-jgpYUJYjqjobkhwpHT3_NTF5P8y-lt7Ak870mJIIs4osjDduAW-7MvE9RVDLPYJO4IrOdFS2HC2e7j1RIXLXj-nyWCXQBcWslp-TlU_rocZXmtMWfDlSiZJ3DeNlpoXkiAfNZtbZQVvhvXP4kYXq6sGr9YeyWJRfq4JjuE0WTsIJfR7Q7-oRPWB0ARrhXSS-m_KnteASdKJA&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQIGBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+part+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLkciqejQHkC68Q9M4vIFGYyDsXiJpvrZnMCn9Sn1k5dyYxOb2Jt2wzAMHoAe5BkzvGf4yzxEjXWs833p-jgpYUJYjqjobkhwpHT3_NTF5P8y-lt7Ak870mJIIs4osjDduAW-7MvE9RVDLPYJO4IrOdFS2HC2e7j1RIXLXj-nyWCXQBcWslp-TlU_rocZXmtMWfDlSiZJ3DeNlpoXkiAfNZtbZQVvhvXP4kYXq6sGr9YeyWJRfq4JjuE0WTsIJfR7Q7-oRPWB0ARrhXSS-m_KnteASdKJA&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzeQ2wtrUhtFtjEVmKZH-eDtRqq2z03-bsPJs8yO6wdHkQxUOa67fb2_e3Iuj0v3aITucFnzoT5YfpqBlBtrXMAXL5lhSa-lrYLTsDaYT_ZTAgm9TSYBH7tqkWUWmtncwUnvGzwZYNEaIV8_3MOML0kHFSHtkaFBjBl3xCXgC8lBeytbjfJFZ7Y_7_RatbYzKZ_UDiMPW-GiPuc8e47DYmMgjpIw2M0rtUulWRNfg3e1bN_SPp_kY8aWecPnMZnqrbAS8y58-Lu2LhQ9jiS1Tsrnd_aPiuqk-oE-FMTp0glGZrbRBQ",
+            "q": "Data Scientist contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+contract&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzeQ2wtrUhtFtjEVmKZH-eDtRqq2z03-bsPJs8yO6wdHkQxUOa67fb2_e3Iuj0v3aITucFnzoT5YfpqBlBtrXMAXL5lhSa-lrYLTsDaYT_ZTAgm9TSYBH7tqkWUWmtncwUnvGzwZYNEaIV8_3MOML0kHFSHtkaFBjBl3xCXgC8lBeytbjfJFZ7Y_7_RatbYzKZ_UDiMPW-GiPuc8e47DYmMgjpIw2M0rtUulWRNfg3e1bN_SPp_kY8aWecPnMZnqrbAS8y58-Lu2LhQ9jiS1Tsrnd_aPiuqk-oE-FMTp0glGZrbRBQ&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQIGBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+contract&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzeQ2wtrUhtFtjEVmKZH-eDtRqq2z03-bsPJs8yO6wdHkQxUOa67fb2_e3Iuj0v3aITucFnzoT5YfpqBlBtrXMAXL5lhSa-lrYLTsDaYT_ZTAgm9TSYBH7tqkWUWmtncwUnvGzwZYNEaIV8_3MOML0kHFSHtkaFBjBl3xCXgC8lBeytbjfJFZ7Y_7_RatbYzKZ_UDiMPW-GiPuc8e47DYmMgjpIw2M0rtUulWRNfg3e1bN_SPp_kY8aWecPnMZnqrbAS8y58-Lu2LhQ9jiS1Tsrnd_aPiuqk-oE-FMTp0glGZrbRBQ&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKz7-wjIcfbyOyoAJvwu2gQmUw68ut0kJ5r6Y7ynEHwa00tf6vj4ywpv6qmtLEjoXQ3gvPQiVB-UAxlhNz4X2SQVHSTfAciBI4-ipeEIHCEtFx1KHMT3cIY44oOFDZaHVyekv5lqddJEYvgnZjhsZnYrmlJADyjfmVw7EgTsFKvbd0e2UslbNEq80dEE10MCQaeZ7_U7M_vXN-TVI6oq4qqpj-e06725e_4jipfa5yblyx1vt5OfITY8Mvq6Wq-L1QNYnwqfi1pjMPXgG0MO3Hst0SSloqPCX42tAxUuYO9R2gswiZlnM5ZIxHTBbvKmGe7pgs34g",
+            "q": "Data Scientist internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+internship&uds=AOm0WdE2fekQnsyfYEw8JPYozOKz7-wjIcfbyOyoAJvwu2gQmUw68ut0kJ5r6Y7ynEHwa00tf6vj4ywpv6qmtLEjoXQ3gvPQiVB-UAxlhNz4X2SQVHSTfAciBI4-ipeEIHCEtFx1KHMT3cIY44oOFDZaHVyekv5lqddJEYvgnZjhsZnYrmlJADyjfmVw7EgTsFKvbd0e2UslbNEq80dEE10MCQaeZ7_U7M_vXN-TVI6oq4qqpj-e06725e_4jipfa5yblyx1vt5OfITY8Mvq6Wq-L1QNYnwqfi1pjMPXgG0MO3Hst0SSloqPCX42tAxUuYO9R2gswiZlnM5ZIxHTBbvKmGe7pgs34g&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQIGBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+internship&uds=AOm0WdE2fekQnsyfYEw8JPYozOKz7-wjIcfbyOyoAJvwu2gQmUw68ut0kJ5r6Y7ynEHwa00tf6vj4ywpv6qmtLEjoXQ3gvPQiVB-UAxlhNz4X2SQVHSTfAciBI4-ipeEIHCEtFx1KHMT3cIY44oOFDZaHVyekv5lqddJEYvgnZjhsZnYrmlJADyjfmVw7EgTsFKvbd0e2UslbNEq80dEE10MCQaeZ7_U7M_vXN-TVI6oq4qqpj-e06725e_4jipfa5yblyx1vt5OfITY8Mvq6Wq-L1QNYnwqfi1pjMPXgG0MO3Hst0SSloqPCX42tAxUuYO9R2gswiZlnM5ZIxHTBbvKmGe7pgs34g&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLnWFzgFWnK_Cpmt8bGrAkGBSEpABtjZkznuigbHKeeiWB83_MBCa9QlFk8hQhncT_zIbO4_KsF6gPLwIEiirWwZaAdInFOpwJYmTMNyJ3MR77VARjE3ard8912DSDW0qdauJdWtEOq7MhSRBHMLB3hJ8oBthgr0oytLOO2T0lNgAsPiq2mNycSnAwEHIffiJcICUKzB0pU9E9fKUgV0-LzhvLHtoeEWC3yPvW1j4aOL7k6mm-JFEeAWYJt0gmJ7Y9j8q5VxGbRJNfwHOjVAY_MxRR9XzQ",
+            "q": "Data Scientist full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+full+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLnWFzgFWnK_Cpmt8bGrAkGBSEpABtjZkznuigbHKeeiWB83_MBCa9QlFk8hQhncT_zIbO4_KsF6gPLwIEiirWwZaAdInFOpwJYmTMNyJ3MR77VARjE3ard8912DSDW0qdauJdWtEOq7MhSRBHMLB3hJ8oBthgr0oytLOO2T0lNgAsPiq2mNycSnAwEHIffiJcICUKzB0pU9E9fKUgV0-LzhvLHtoeEWC3yPvW1j4aOL7k6mm-JFEeAWYJt0gmJ7Y9j8q5VxGbRJNfwHOjVAY_MxRR9XzQ&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQIGBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+full+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLnWFzgFWnK_Cpmt8bGrAkGBSEpABtjZkznuigbHKeeiWB83_MBCa9QlFk8hQhncT_zIbO4_KsF6gPLwIEiirWwZaAdInFOpwJYmTMNyJ3MR77VARjE3ard8912DSDW0qdauJdWtEOq7MhSRBHMLB3hJ8oBthgr0oytLOO2T0lNgAsPiq2mNycSnAwEHIffiJcICUKzB0pU9E9fKUgV0-LzhvLHtoeEWC3yPvW1j4aOL7k6mm-JFEeAWYJt0gmJ7Y9j8q5VxGbRJNfwHOjVAY_MxRR9XzQ&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLkciqejQHkC68Q9M4vIFGYyDsXiJpvrZnMCn9Sn1k5dyYxOb2Jt2wzAMHoAe5BkzvGf4yzxEjXWs833p-jgpYUJYjqjobkhwpHT3_NTF5P8y-lt7Ak870mJIIs4osjDduAW-7MvE9RVDLPYJO4IrOdFS2HC2e7j1RIXLXj-nyWCXQBcWslp-TlU_rocZXmtMWfDlSiZJ3DeNlpoXkiAfNZtbZQVvhvXP4kYXq6sGr9YeyWJRfq4JjuE0WTsIJfR7Q7-oRPWB0ARrhXSS-m_KnteASdKJA",
+            "q": "Data Scientist part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+part+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLkciqejQHkC68Q9M4vIFGYyDsXiJpvrZnMCn9Sn1k5dyYxOb2Jt2wzAMHoAe5BkzvGf4yzxEjXWs833p-jgpYUJYjqjobkhwpHT3_NTF5P8y-lt7Ak870mJIIs4osjDduAW-7MvE9RVDLPYJO4IrOdFS2HC2e7j1RIXLXj-nyWCXQBcWslp-TlU_rocZXmtMWfDlSiZJ3DeNlpoXkiAfNZtbZQVvhvXP4kYXq6sGr9YeyWJRfq4JjuE0WTsIJfR7Q7-oRPWB0ARrhXSS-m_KnteASdKJA&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQIGBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+part+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLkciqejQHkC68Q9M4vIFGYyDsXiJpvrZnMCn9Sn1k5dyYxOb2Jt2wzAMHoAe5BkzvGf4yzxEjXWs833p-jgpYUJYjqjobkhwpHT3_NTF5P8y-lt7Ak870mJIIs4osjDduAW-7MvE9RVDLPYJO4IrOdFS2HC2e7j1RIXLXj-nyWCXQBcWslp-TlU_rocZXmtMWfDlSiZJ3DeNlpoXkiAfNZtbZQVvhvXP4kYXq6sGr9YeyWJRfq4JjuE0WTsIJfR7Q7-oRPWB0ARrhXSS-m_KnteASdKJA&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzeQ2wtrUhtFtjEVmKZH-eDtRqq2z03-bsPJs8yO6wdHkQxUOa67fb2_e3Iuj0v3aITucFnzoT5YfpqBlBtrXMAXL5lhSa-lrYLTsDaYT_ZTAgm9TSYBH7tqkWUWmtncwUnvGzwZYNEaIV8_3MOML0kHFSHtkaFBjBl3xCXgC8lBeytbjfJFZ7Y_7_RatbYzKZ_UDiMPW-GiPuc8e47DYmMgjpIw2M0rtUulWRNfg3e1bN_SPp_kY8aWecPnMZnqrbAS8y58-Lu2LhQ9jiS1Tsrnd_aPiuqk-oE-FMTp0glGZrbRBQ",
+            "q": "Data Scientist contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+contract&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzeQ2wtrUhtFtjEVmKZH-eDtRqq2z03-bsPJs8yO6wdHkQxUOa67fb2_e3Iuj0v3aITucFnzoT5YfpqBlBtrXMAXL5lhSa-lrYLTsDaYT_ZTAgm9TSYBH7tqkWUWmtncwUnvGzwZYNEaIV8_3MOML0kHFSHtkaFBjBl3xCXgC8lBeytbjfJFZ7Y_7_RatbYzKZ_UDiMPW-GiPuc8e47DYmMgjpIw2M0rtUulWRNfg3e1bN_SPp_kY8aWecPnMZnqrbAS8y58-Lu2LhQ9jiS1Tsrnd_aPiuqk-oE-FMTp0glGZrbRBQ&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQIGBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+contract&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzeQ2wtrUhtFtjEVmKZH-eDtRqq2z03-bsPJs8yO6wdHkQxUOa67fb2_e3Iuj0v3aITucFnzoT5YfpqBlBtrXMAXL5lhSa-lrYLTsDaYT_ZTAgm9TSYBH7tqkWUWmtncwUnvGzwZYNEaIV8_3MOML0kHFSHtkaFBjBl3xCXgC8lBeytbjfJFZ7Y_7_RatbYzKZ_UDiMPW-GiPuc8e47DYmMgjpIw2M0rtUulWRNfg3e1bN_SPp_kY8aWecPnMZnqrbAS8y58-Lu2LhQ9jiS1Tsrnd_aPiuqk-oE-FMTp0glGZrbRBQ&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKz7-wjIcfbyOyoAJvwu2gQmUw68ut0kJ5r6Y7ynEHwa00tf6vj4ywpv6qmtLEjoXQ3gvPQiVB-UAxlhNz4X2SQVHSTfAciBI4-ipeEIHCEtFx1KHMT3cIY44oOFDZaHVyekv5lqddJEYvgnZjhsZnYrmlJADyjfmVw7EgTsFKvbd0e2UslbNEq80dEE10MCQaeZ7_U7M_vXN-TVI6oq4qqpj-e06725e_4jipfa5yblyx1vt5OfITY8Mvq6Wq-L1QNYnwqfi1pjMPXgG0MO3Hst0SSloqPCX42tAxUuYO9R2gswiZlnM5ZIxHTBbvKmGe7pgs34g",
+            "q": "Data Scientist internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+internship&uds=AOm0WdE2fekQnsyfYEw8JPYozOKz7-wjIcfbyOyoAJvwu2gQmUw68ut0kJ5r6Y7ynEHwa00tf6vj4ywpv6qmtLEjoXQ3gvPQiVB-UAxlhNz4X2SQVHSTfAciBI4-ipeEIHCEtFx1KHMT3cIY44oOFDZaHVyekv5lqddJEYvgnZjhsZnYrmlJADyjfmVw7EgTsFKvbd0e2UslbNEq80dEE10MCQaeZ7_U7M_vXN-TVI6oq4qqpj-e06725e_4jipfa5yblyx1vt5OfITY8Mvq6Wq-L1QNYnwqfi1pjMPXgG0MO3Hst0SSloqPCX42tAxUuYO9R2gswiZlnM5ZIxHTBbvKmGe7pgs34g&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQIGBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+internship&uds=AOm0WdE2fekQnsyfYEw8JPYozOKz7-wjIcfbyOyoAJvwu2gQmUw68ut0kJ5r6Y7ynEHwa00tf6vj4ywpv6qmtLEjoXQ3gvPQiVB-UAxlhNz4X2SQVHSTfAciBI4-ipeEIHCEtFx1KHMT3cIY44oOFDZaHVyekv5lqddJEYvgnZjhsZnYrmlJADyjfmVw7EgTsFKvbd0e2UslbNEq80dEE10MCQaeZ7_U7M_vXN-TVI6oq4qqpj-e06725e_4jipfa5yblyx1vt5OfITY8Mvq6Wq-L1QNYnwqfi1pjMPXgG0MO3Hst0SSloqPCX42tAxUuYO9R2gswiZlnM5ZIxHTBbvKmGe7pgs34g&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        }
+      ]
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzqHMpoEs90edUGuKfhezSxzzREWhF0ifhkoUD5pJ7yvpvs7TEOI07Z9I7vTySu0BN5bjFoeUD2eGr2gPTEm4UN9fT7vXxPuESqWZ_twuPV4Wtda4uctx1j5tvgl_9zmB_o9epp7nPWijOf1hPFvslfb0b696uSuz1xrKwbo3T0XTYXH1mZ1BupAw47NqOXE8TyBYbo6yZXUpYuTHcOCWZLLoLqcjMD6BNtyxjBiFTJA8WGsRy27oggAdwU0i93vuPIu9ofn9OfqkYBomLgN7fbCbfLhiDUr32Bo6BTDFoMTc72pEvPlwjnk2OOH239Zjy_mc7Q2CRXtju0XMjf2v-MfwPhu4",
+            "q": "Data Scientist since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+since+yesterday&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzqHMpoEs90edUGuKfhezSxzzREWhF0ifhkoUD5pJ7yvpvs7TEOI07Z9I7vTySu0BN5bjFoeUD2eGr2gPTEm4UN9fT7vXxPuESqWZ_twuPV4Wtda4uctx1j5tvgl_9zmB_o9epp7nPWijOf1hPFvslfb0b696uSuz1xrKwbo3T0XTYXH1mZ1BupAw47NqOXE8TyBYbo6yZXUpYuTHcOCWZLLoLqcjMD6BNtyxjBiFTJA8WGsRy27oggAdwU0i93vuPIu9ofn9OfqkYBomLgN7fbCbfLhiDUr32Bo6BTDFoMTc72pEvPlwjnk2OOH239Zjy_mc7Q2CRXtju0XMjf2v-MfwPhu4&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+since+yesterday&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzqHMpoEs90edUGuKfhezSxzzREWhF0ifhkoUD5pJ7yvpvs7TEOI07Z9I7vTySu0BN5bjFoeUD2eGr2gPTEm4UN9fT7vXxPuESqWZ_twuPV4Wtda4uctx1j5tvgl_9zmB_o9epp7nPWijOf1hPFvslfb0b696uSuz1xrKwbo3T0XTYXH1mZ1BupAw47NqOXE8TyBYbo6yZXUpYuTHcOCWZLLoLqcjMD6BNtyxjBiFTJA8WGsRy27oggAdwU0i93vuPIu9ofn9OfqkYBomLgN7fbCbfLhiDUr32Bo6BTDFoMTc72pEvPlwjnk2OOH239Zjy_mc7Q2CRXtju0XMjf2v-MfwPhu4&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzzKBGahWvRLWGogYUPGrMDTyTnivE6ZJGGCFbLEtA-rMpZpxJcfqtanBFxDoQFq0TTDU-KBnBl0De8Z3bHQkr1ollg32-TNoSAvv1__xZr7Wbj2U2r-qZcAcgI4fCBL6CABsOCOeMBNOKVcAdZsGJ9s7VKQbL0K085sCYndAs7wSoRmrsvNhaEYByuQjEXZgMl9fmM3cwphpmkh6R0g6kMNdpRMYZU0l0VPbE7uE_i4iuZEvHhvQYukkR0M3mnEYR3Z1pkZ1tkPbU1O_FkYPVBQk_MPiR8GYhFKy06zJDQuncVy1kqugPGCKnpBCgpsoPA374n1v9uxkBMetkm_IF3Crlo9Q",
+            "q": "Data Scientist in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+in+the+last+3+days&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzzKBGahWvRLWGogYUPGrMDTyTnivE6ZJGGCFbLEtA-rMpZpxJcfqtanBFxDoQFq0TTDU-KBnBl0De8Z3bHQkr1ollg32-TNoSAvv1__xZr7Wbj2U2r-qZcAcgI4fCBL6CABsOCOeMBNOKVcAdZsGJ9s7VKQbL0K085sCYndAs7wSoRmrsvNhaEYByuQjEXZgMl9fmM3cwphpmkh6R0g6kMNdpRMYZU0l0VPbE7uE_i4iuZEvHhvQYukkR0M3mnEYR3Z1pkZ1tkPbU1O_FkYPVBQk_MPiR8GYhFKy06zJDQuncVy1kqugPGCKnpBCgpsoPA374n1v9uxkBMetkm_IF3Crlo9Q&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+in+the+last+3+days&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzzKBGahWvRLWGogYUPGrMDTyTnivE6ZJGGCFbLEtA-rMpZpxJcfqtanBFxDoQFq0TTDU-KBnBl0De8Z3bHQkr1ollg32-TNoSAvv1__xZr7Wbj2U2r-qZcAcgI4fCBL6CABsOCOeMBNOKVcAdZsGJ9s7VKQbL0K085sCYndAs7wSoRmrsvNhaEYByuQjEXZgMl9fmM3cwphpmkh6R0g6kMNdpRMYZU0l0VPbE7uE_i4iuZEvHhvQYukkR0M3mnEYR3Z1pkZ1tkPbU1O_FkYPVBQk_MPiR8GYhFKy06zJDQuncVy1kqugPGCKnpBCgpsoPA374n1v9uxkBMetkm_IF3Crlo9Q&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzPHkOB7ltzmeoQIr2OsVjJPFmPUf8-orvx2fhf2U5Eg0mTcOwb8fxuL7Y9EFr0g0QRYwugSne3kDKr5lmpfQPWY1QzgNDVoXXBUzsuAoGDRaaN16FdLt1_0UmdbFpvMSJ1fwd4tu0hToQ3GNAsHa_JRx2t9xOHKfTk6WOT6zWEOJ9z6RIIsZsi4CBe_6Y7tL_hSjyTstLHgJSJu8EUUgIcNTeLVoSmbPrxgd-0B5ne4FaAU7Z8QEBkG5E9gBIXhni_1e-M33baC1cWV0yIc92938-_5Nc1tbo28M7kPoUas3FiSW0f2g92U1c5PjEITDot-nJXk9U8fhmBdqhiimzEVqugtU",
+            "q": "Data Scientist in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+in+the+last+week&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzPHkOB7ltzmeoQIr2OsVjJPFmPUf8-orvx2fhf2U5Eg0mTcOwb8fxuL7Y9EFr0g0QRYwugSne3kDKr5lmpfQPWY1QzgNDVoXXBUzsuAoGDRaaN16FdLt1_0UmdbFpvMSJ1fwd4tu0hToQ3GNAsHa_JRx2t9xOHKfTk6WOT6zWEOJ9z6RIIsZsi4CBe_6Y7tL_hSjyTstLHgJSJu8EUUgIcNTeLVoSmbPrxgd-0B5ne4FaAU7Z8QEBkG5E9gBIXhni_1e-M33baC1cWV0yIc92938-_5Nc1tbo28M7kPoUas3FiSW0f2g92U1c5PjEITDot-nJXk9U8fhmBdqhiimzEVqugtU&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+in+the+last+week&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzPHkOB7ltzmeoQIr2OsVjJPFmPUf8-orvx2fhf2U5Eg0mTcOwb8fxuL7Y9EFr0g0QRYwugSne3kDKr5lmpfQPWY1QzgNDVoXXBUzsuAoGDRaaN16FdLt1_0UmdbFpvMSJ1fwd4tu0hToQ3GNAsHa_JRx2t9xOHKfTk6WOT6zWEOJ9z6RIIsZsi4CBe_6Y7tL_hSjyTstLHgJSJu8EUUgIcNTeLVoSmbPrxgd-0B5ne4FaAU7Z8QEBkG5E9gBIXhni_1e-M33baC1cWV0yIc92938-_5Nc1tbo28M7kPoUas3FiSW0f2g92U1c5PjEITDot-nJXk9U8fhmBdqhiimzEVqugtU&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzyZT-cFJlUcvEQHuX8pGk8YLDrOM14619Ljm8DZkKZLzTzkt95FfdUWgeBIQJDCBGnJaa7SgIEFx-t0N5rYslAqGQx4xOIsMoVdKnqxZiUK23CnLyqt8Y5pifTHf8GHILkWgaEbJBW0zvnfHmnwNlCjM7xzj11LbV0q0szpybiMtbEixvK9j6QCFoOqUaCwEvTzXstOrpN7yjoyWogDeu9lpPjrh5xGgp77QkhsBfDVhW-wFcj0-gApR_5fvRQiXg669l_wRWe6MvNGt5sBijhNAVAKrJJvlNqzOo0skx28r6l4v1D1s3-kmU7jwCSQjFNf8d_aorMAd9tkW8pEVIorENOg4",
+            "q": "Data Scientist in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+in+the+last+month&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzyZT-cFJlUcvEQHuX8pGk8YLDrOM14619Ljm8DZkKZLzTzkt95FfdUWgeBIQJDCBGnJaa7SgIEFx-t0N5rYslAqGQx4xOIsMoVdKnqxZiUK23CnLyqt8Y5pifTHf8GHILkWgaEbJBW0zvnfHmnwNlCjM7xzj11LbV0q0szpybiMtbEixvK9j6QCFoOqUaCwEvTzXstOrpN7yjoyWogDeu9lpPjrh5xGgp77QkhsBfDVhW-wFcj0-gApR_5fvRQiXg669l_wRWe6MvNGt5sBijhNAVAKrJJvlNqzOo0skx28r6l4v1D1s3-kmU7jwCSQjFNf8d_aorMAd9tkW8pEVIorENOg4&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+in+the+last+month&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzyZT-cFJlUcvEQHuX8pGk8YLDrOM14619Ljm8DZkKZLzTzkt95FfdUWgeBIQJDCBGnJaa7SgIEFx-t0N5rYslAqGQx4xOIsMoVdKnqxZiUK23CnLyqt8Y5pifTHf8GHILkWgaEbJBW0zvnfHmnwNlCjM7xzj11LbV0q0szpybiMtbEixvK9j6QCFoOqUaCwEvTzXstOrpN7yjoyWogDeu9lpPjrh5xGgp77QkhsBfDVhW-wFcj0-gApR_5fvRQiXg669l_wRWe6MvNGt5sBijhNAVAKrJJvlNqzOo0skx28r6l4v1D1s3-kmU7jwCSQjFNf8d_aorMAd9tkW8pEVIorENOg4&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        }
+      ]
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzqHMpoEs90edUGuKfhezSxzzREWhF0ifhkoUD5pJ7yvpvs7TEOI07Z9I7vTySu0BN5bjFoeUD2eGr2gPTEm4UN9fT7vXxPuESqWZ_twuPV4Wtda4uctx1j5tvgl_9zmB_o9epp7nPWijOf1hPFvslfb0b696uSuz1xrKwbo3T0XTYXH1mZ1BupAw47NqOXE8TyBYbo6yZXUpYuTHcOCWZLLoLqcjMD6BNtyxjBiFTJA8WGsRy27oggAdwU0i93vuPIu9ofn9OfqkYBomLgN7fbCbfLhiDUr32Bo6BTDFoMTc72pEvPlwjnk2OOH239Zjy_mc7Q2CRXtju0XMjf2v-MfwPhu4",
+            "q": "Data Scientist since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+since+yesterday&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzqHMpoEs90edUGuKfhezSxzzREWhF0ifhkoUD5pJ7yvpvs7TEOI07Z9I7vTySu0BN5bjFoeUD2eGr2gPTEm4UN9fT7vXxPuESqWZ_twuPV4Wtda4uctx1j5tvgl_9zmB_o9epp7nPWijOf1hPFvslfb0b696uSuz1xrKwbo3T0XTYXH1mZ1BupAw47NqOXE8TyBYbo6yZXUpYuTHcOCWZLLoLqcjMD6BNtyxjBiFTJA8WGsRy27oggAdwU0i93vuPIu9ofn9OfqkYBomLgN7fbCbfLhiDUr32Bo6BTDFoMTc72pEvPlwjnk2OOH239Zjy_mc7Q2CRXtju0XMjf2v-MfwPhu4&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILhAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+since+yesterday&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzqHMpoEs90edUGuKfhezSxzzREWhF0ifhkoUD5pJ7yvpvs7TEOI07Z9I7vTySu0BN5bjFoeUD2eGr2gPTEm4UN9fT7vXxPuESqWZ_twuPV4Wtda4uctx1j5tvgl_9zmB_o9epp7nPWijOf1hPFvslfb0b696uSuz1xrKwbo3T0XTYXH1mZ1BupAw47NqOXE8TyBYbo6yZXUpYuTHcOCWZLLoLqcjMD6BNtyxjBiFTJA8WGsRy27oggAdwU0i93vuPIu9ofn9OfqkYBomLgN7fbCbfLhiDUr32Bo6BTDFoMTc72pEvPlwjnk2OOH239Zjy_mc7Q2CRXtju0XMjf2v-MfwPhu4&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzzKBGahWvRLWGogYUPGrMDTyTnivE6ZJGGCFbLEtA-rMpZpxJcfqtanBFxDoQFq0TTDU-KBnBl0De8Z3bHQkr1ollg32-TNoSAvv1__xZr7Wbj2U2r-qZcAcgI4fCBL6CABsOCOeMBNOKVcAdZsGJ9s7VKQbL0K085sCYndAs7wSoRmrsvNhaEYByuQjEXZgMl9fmM3cwphpmkh6R0g6kMNdpRMYZU0l0VPbE7uE_i4iuZEvHhvQYukkR0M3mnEYR3Z1pkZ1tkPbU1O_FkYPVBQk_MPiR8GYhFKy06zJDQuncVy1kqugPGCKnpBCgpsoPA374n1v9uxkBMetkm_IF3Crlo9Q",
+            "q": "Data Scientist in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+in+the+last+3+days&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzzKBGahWvRLWGogYUPGrMDTyTnivE6ZJGGCFbLEtA-rMpZpxJcfqtanBFxDoQFq0TTDU-KBnBl0De8Z3bHQkr1ollg32-TNoSAvv1__xZr7Wbj2U2r-qZcAcgI4fCBL6CABsOCOeMBNOKVcAdZsGJ9s7VKQbL0K085sCYndAs7wSoRmrsvNhaEYByuQjEXZgMl9fmM3cwphpmkh6R0g6kMNdpRMYZU0l0VPbE7uE_i4iuZEvHhvQYukkR0M3mnEYR3Z1pkZ1tkPbU1O_FkYPVBQk_MPiR8GYhFKy06zJDQuncVy1kqugPGCKnpBCgpsoPA374n1v9uxkBMetkm_IF3Crlo9Q&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILhAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+in+the+last+3+days&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzzKBGahWvRLWGogYUPGrMDTyTnivE6ZJGGCFbLEtA-rMpZpxJcfqtanBFxDoQFq0TTDU-KBnBl0De8Z3bHQkr1ollg32-TNoSAvv1__xZr7Wbj2U2r-qZcAcgI4fCBL6CABsOCOeMBNOKVcAdZsGJ9s7VKQbL0K085sCYndAs7wSoRmrsvNhaEYByuQjEXZgMl9fmM3cwphpmkh6R0g6kMNdpRMYZU0l0VPbE7uE_i4iuZEvHhvQYukkR0M3mnEYR3Z1pkZ1tkPbU1O_FkYPVBQk_MPiR8GYhFKy06zJDQuncVy1kqugPGCKnpBCgpsoPA374n1v9uxkBMetkm_IF3Crlo9Q&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzPHkOB7ltzmeoQIr2OsVjJPFmPUf8-orvx2fhf2U5Eg0mTcOwb8fxuL7Y9EFr0g0QRYwugSne3kDKr5lmpfQPWY1QzgNDVoXXBUzsuAoGDRaaN16FdLt1_0UmdbFpvMSJ1fwd4tu0hToQ3GNAsHa_JRx2t9xOHKfTk6WOT6zWEOJ9z6RIIsZsi4CBe_6Y7tL_hSjyTstLHgJSJu8EUUgIcNTeLVoSmbPrxgd-0B5ne4FaAU7Z8QEBkG5E9gBIXhni_1e-M33baC1cWV0yIc92938-_5Nc1tbo28M7kPoUas3FiSW0f2g92U1c5PjEITDot-nJXk9U8fhmBdqhiimzEVqugtU",
+            "q": "Data Scientist in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+in+the+last+week&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzPHkOB7ltzmeoQIr2OsVjJPFmPUf8-orvx2fhf2U5Eg0mTcOwb8fxuL7Y9EFr0g0QRYwugSne3kDKr5lmpfQPWY1QzgNDVoXXBUzsuAoGDRaaN16FdLt1_0UmdbFpvMSJ1fwd4tu0hToQ3GNAsHa_JRx2t9xOHKfTk6WOT6zWEOJ9z6RIIsZsi4CBe_6Y7tL_hSjyTstLHgJSJu8EUUgIcNTeLVoSmbPrxgd-0B5ne4FaAU7Z8QEBkG5E9gBIXhni_1e-M33baC1cWV0yIc92938-_5Nc1tbo28M7kPoUas3FiSW0f2g92U1c5PjEITDot-nJXk9U8fhmBdqhiimzEVqugtU&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILhAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+in+the+last+week&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzPHkOB7ltzmeoQIr2OsVjJPFmPUf8-orvx2fhf2U5Eg0mTcOwb8fxuL7Y9EFr0g0QRYwugSne3kDKr5lmpfQPWY1QzgNDVoXXBUzsuAoGDRaaN16FdLt1_0UmdbFpvMSJ1fwd4tu0hToQ3GNAsHa_JRx2t9xOHKfTk6WOT6zWEOJ9z6RIIsZsi4CBe_6Y7tL_hSjyTstLHgJSJu8EUUgIcNTeLVoSmbPrxgd-0B5ne4FaAU7Z8QEBkG5E9gBIXhni_1e-M33baC1cWV0yIc92938-_5Nc1tbo28M7kPoUas3FiSW0f2g92U1c5PjEITDot-nJXk9U8fhmBdqhiimzEVqugtU&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzyZT-cFJlUcvEQHuX8pGk8YLDrOM14619Ljm8DZkKZLzTzkt95FfdUWgeBIQJDCBGnJaa7SgIEFx-t0N5rYslAqGQx4xOIsMoVdKnqxZiUK23CnLyqt8Y5pifTHf8GHILkWgaEbJBW0zvnfHmnwNlCjM7xzj11LbV0q0szpybiMtbEixvK9j6QCFoOqUaCwEvTzXstOrpN7yjoyWogDeu9lpPjrh5xGgp77QkhsBfDVhW-wFcj0-gApR_5fvRQiXg669l_wRWe6MvNGt5sBijhNAVAKrJJvlNqzOo0skx28r6l4v1D1s3-kmU7jwCSQjFNf8d_aorMAd9tkW8pEVIorENOg4",
+            "q": "Data Scientist in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+in+the+last+month&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzyZT-cFJlUcvEQHuX8pGk8YLDrOM14619Ljm8DZkKZLzTzkt95FfdUWgeBIQJDCBGnJaa7SgIEFx-t0N5rYslAqGQx4xOIsMoVdKnqxZiUK23CnLyqt8Y5pifTHf8GHILkWgaEbJBW0zvnfHmnwNlCjM7xzj11LbV0q0szpybiMtbEixvK9j6QCFoOqUaCwEvTzXstOrpN7yjoyWogDeu9lpPjrh5xGgp77QkhsBfDVhW-wFcj0-gApR_5fvRQiXg669l_wRWe6MvNGt5sBijhNAVAKrJJvlNqzOo0skx28r6l4v1D1s3-kmU7jwCSQjFNf8d_aorMAd9tkW8pEVIorENOg4&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILhAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+in+the+last+month&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzyZT-cFJlUcvEQHuX8pGk8YLDrOM14619Ljm8DZkKZLzTzkt95FfdUWgeBIQJDCBGnJaa7SgIEFx-t0N5rYslAqGQx4xOIsMoVdKnqxZiUK23CnLyqt8Y5pifTHf8GHILkWgaEbJBW0zvnfHmnwNlCjM7xzj11LbV0q0szpybiMtbEixvK9j6QCFoOqUaCwEvTzXstOrpN7yjoyWogDeu9lpPjrh5xGgp77QkhsBfDVhW-wFcj0-gApR_5fvRQiXg669l_wRWe6MvNGt5sBijhNAVAKrJJvlNqzOo0skx28r6l4v1D1s3-kmU7jwCSQjFNf8d_aorMAd9tkW8pEVIorENOg4&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLnWFzgFWnK_Cpmt8bGrAkGBSEpABtjZkznuigbHKeeiWB83_MBCa9QlFk8hQhncT_zIbO4_KsF6gPLwIEiirWwZaAdInFOpwJYmTMNyJ3MR77VARjE3ard8912DSDW0qdauJdWtEOq7MhSRBHMLB3hJ8oBthgr0oytLOO2T0lNgAsPiq2mNycSnAwEHIffiJcICUKzB0pU9E9fKUgV0-LzhvLHtoeEWC3yPvW1j4aOL7k6mm-JFEeAWYJt0gmJ7Y9j8q5VxGbRJNfwHOjVAY_MxRR9XzQ",
+            "q": "Data Scientist full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+full+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLnWFzgFWnK_Cpmt8bGrAkGBSEpABtjZkznuigbHKeeiWB83_MBCa9QlFk8hQhncT_zIbO4_KsF6gPLwIEiirWwZaAdInFOpwJYmTMNyJ3MR77VARjE3ard8912DSDW0qdauJdWtEOq7MhSRBHMLB3hJ8oBthgr0oytLOO2T0lNgAsPiq2mNycSnAwEHIffiJcICUKzB0pU9E9fKUgV0-LzhvLHtoeEWC3yPvW1j4aOL7k6mm-JFEeAWYJt0gmJ7Y9j8q5VxGbRJNfwHOjVAY_MxRR9XzQ&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILRAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+full+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLnWFzgFWnK_Cpmt8bGrAkGBSEpABtjZkznuigbHKeeiWB83_MBCa9QlFk8hQhncT_zIbO4_KsF6gPLwIEiirWwZaAdInFOpwJYmTMNyJ3MR77VARjE3ard8912DSDW0qdauJdWtEOq7MhSRBHMLB3hJ8oBthgr0oytLOO2T0lNgAsPiq2mNycSnAwEHIffiJcICUKzB0pU9E9fKUgV0-LzhvLHtoeEWC3yPvW1j4aOL7k6mm-JFEeAWYJt0gmJ7Y9j8q5VxGbRJNfwHOjVAY_MxRR9XzQ&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLkciqejQHkC68Q9M4vIFGYyDsXiJpvrZnMCn9Sn1k5dyYxOb2Jt2wzAMHoAe5BkzvGf4yzxEjXWs833p-jgpYUJYjqjobkhwpHT3_NTF5P8y-lt7Ak870mJIIs4osjDduAW-7MvE9RVDLPYJO4IrOdFS2HC2e7j1RIXLXj-nyWCXQBcWslp-TlU_rocZXmtMWfDlSiZJ3DeNlpoXkiAfNZtbZQVvhvXP4kYXq6sGr9YeyWJRfq4JjuE0WTsIJfR7Q7-oRPWB0ARrhXSS-m_KnteASdKJA",
+            "q": "Data Scientist part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+part+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLkciqejQHkC68Q9M4vIFGYyDsXiJpvrZnMCn9Sn1k5dyYxOb2Jt2wzAMHoAe5BkzvGf4yzxEjXWs833p-jgpYUJYjqjobkhwpHT3_NTF5P8y-lt7Ak870mJIIs4osjDduAW-7MvE9RVDLPYJO4IrOdFS2HC2e7j1RIXLXj-nyWCXQBcWslp-TlU_rocZXmtMWfDlSiZJ3DeNlpoXkiAfNZtbZQVvhvXP4kYXq6sGr9YeyWJRfq4JjuE0WTsIJfR7Q7-oRPWB0ARrhXSS-m_KnteASdKJA&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILRAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+part+time&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzccQCNZ_jy7KipcNegQUjLE7NE53Od12P2NNifTYygLkciqejQHkC68Q9M4vIFGYyDsXiJpvrZnMCn9Sn1k5dyYxOb2Jt2wzAMHoAe5BkzvGf4yzxEjXWs833p-jgpYUJYjqjobkhwpHT3_NTF5P8y-lt7Ak870mJIIs4osjDduAW-7MvE9RVDLPYJO4IrOdFS2HC2e7j1RIXLXj-nyWCXQBcWslp-TlU_rocZXmtMWfDlSiZJ3DeNlpoXkiAfNZtbZQVvhvXP4kYXq6sGr9YeyWJRfq4JjuE0WTsIJfR7Q7-oRPWB0ARrhXSS-m_KnteASdKJA&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKzeQ2wtrUhtFtjEVmKZH-eDtRqq2z03-bsPJs8yO6wdHkQxUOa67fb2_e3Iuj0v3aITucFnzoT5YfpqBlBtrXMAXL5lhSa-lrYLTsDaYT_ZTAgm9TSYBH7tqkWUWmtncwUnvGzwZYNEaIV8_3MOML0kHFSHtkaFBjBl3xCXgC8lBeytbjfJFZ7Y_7_RatbYzKZ_UDiMPW-GiPuc8e47DYmMgjpIw2M0rtUulWRNfg3e1bN_SPp_kY8aWecPnMZnqrbAS8y58-Lu2LhQ9jiS1Tsrnd_aPiuqk-oE-FMTp0glGZrbRBQ",
+            "q": "Data Scientist contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+contract&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzeQ2wtrUhtFtjEVmKZH-eDtRqq2z03-bsPJs8yO6wdHkQxUOa67fb2_e3Iuj0v3aITucFnzoT5YfpqBlBtrXMAXL5lhSa-lrYLTsDaYT_ZTAgm9TSYBH7tqkWUWmtncwUnvGzwZYNEaIV8_3MOML0kHFSHtkaFBjBl3xCXgC8lBeytbjfJFZ7Y_7_RatbYzKZ_UDiMPW-GiPuc8e47DYmMgjpIw2M0rtUulWRNfg3e1bN_SPp_kY8aWecPnMZnqrbAS8y58-Lu2LhQ9jiS1Tsrnd_aPiuqk-oE-FMTp0glGZrbRBQ&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILRAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+contract&uds=AOm0WdE2fekQnsyfYEw8JPYozOKzeQ2wtrUhtFtjEVmKZH-eDtRqq2z03-bsPJs8yO6wdHkQxUOa67fb2_e3Iuj0v3aITucFnzoT5YfpqBlBtrXMAXL5lhSa-lrYLTsDaYT_ZTAgm9TSYBH7tqkWUWmtncwUnvGzwZYNEaIV8_3MOML0kHFSHtkaFBjBl3xCXgC8lBeytbjfJFZ7Y_7_RatbYzKZ_UDiMPW-GiPuc8e47DYmMgjpIw2M0rtUulWRNfg3e1bN_SPp_kY8aWecPnMZnqrbAS8y58-Lu2LhQ9jiS1Tsrnd_aPiuqk-oE-FMTp0glGZrbRBQ&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AOm0WdE2fekQnsyfYEw8JPYozOKz7-wjIcfbyOyoAJvwu2gQmUw68ut0kJ5r6Y7ynEHwa00tf6vj4ywpv6qmtLEjoXQ3gvPQiVB-UAxlhNz4X2SQVHSTfAciBI4-ipeEIHCEtFx1KHMT3cIY44oOFDZaHVyekv5lqddJEYvgnZjhsZnYrmlJADyjfmVw7EgTsFKvbd0e2UslbNEq80dEE10MCQaeZ7_U7M_vXN-TVI6oq4qqpj-e06725e_4jipfa5yblyx1vt5OfITY8Mvq6Wq-L1QNYnwqfi1pjMPXgG0MO3Hst0SSloqPCX42tAxUuYO9R2gswiZlnM5ZIxHTBbvKmGe7pgs34g",
+            "q": "Data Scientist internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=b3c9e961bcc05c16&hl=en&q=Data+Scientist+internship&uds=AOm0WdE2fekQnsyfYEw8JPYozOKz7-wjIcfbyOyoAJvwu2gQmUw68ut0kJ5r6Y7ynEHwa00tf6vj4ywpv6qmtLEjoXQ3gvPQiVB-UAxlhNz4X2SQVHSTfAciBI4-ipeEIHCEtFx1KHMT3cIY44oOFDZaHVyekv5lqddJEYvgnZjhsZnYrmlJADyjfmVw7EgTsFKvbd0e2UslbNEq80dEE10MCQaeZ7_U7M_vXN-TVI6oq4qqpj-e06725e_4jipfa5yblyx1vt5OfITY8Mvq6Wq-L1QNYnwqfi1pjMPXgG0MO3Hst0SSloqPCX42tAxUuYO9R2gswiZlnM5ZIxHTBbvKmGe7pgs34g&udm=8&sa=X&ved=2ahUKEwi5trztjsSQAxWtrokEHdw4BxUQkbEKegQILRAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&q=Data+Scientist+internship&uds=AOm0WdE2fekQnsyfYEw8JPYozOKz7-wjIcfbyOyoAJvwu2gQmUw68ut0kJ5r6Y7ynEHwa00tf6vj4ywpv6qmtLEjoXQ3gvPQiVB-UAxlhNz4X2SQVHSTfAciBI4-ipeEIHCEtFx1KHMT3cIY44oOFDZaHVyekv5lqddJEYvgnZjhsZnYrmlJADyjfmVw7EgTsFKvbd0e2UslbNEq80dEE10MCQaeZ7_U7M_vXN-TVI6oq4qqpj-e06725e_4jipfa5yblyx1vt5OfITY8Mvq6Wq-L1QNYnwqfi1pjMPXgG0MO3Hst0SSloqPCX42tAxUuYO9R2gswiZlnM5ZIxHTBbvKmGe7pgs34g&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+        }
+      ]
+    }
+  ],
+  "jobs_results": [
+    {
+      "title": "IL0202 – Data Scientist",
+      "company_name": "RR Donnelley",
+      "location": "Warrenville, IL",
+      "via": "Smart Recruiters Jobs",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=7b1RYd2jkvG7QNfxAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXHsQrCMBAAUFz7CS7eLNqEgouuBal0qoNjScPRRuJdyB1SNz9B8A_9EnV58IrXorBNaytbwef5htqpg7MPSBpEYQsnHkDQZT8BExyZx4jLw6SaZG-MSCxHUafBl55vhgkHns2VB_nTy-QypugU-2pn5zLRuF51HdRMhDHiAwLBxeWMdA-_b6Bpv-JN9s2TAAAA&shmds=v1_AdeF8KhTTE74Rwz0t_0kaEKJvchn-FyNZQrXDGzCS2sGYqXdNA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=7b1RYd2jkvG7QNfxAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d02437a0579b7b76c003f58c5b944360d8af5e5ae53984d5022.jpeg",
+      "extensions": [
+        "3 days ago",
+        "Full-time",
+        "Dental insurance",
+        "Paid time off",
+        "Health insurance"
+      ],
+      "detected_extensions": {
+        "posted_at": "3 days ago",
+        "schedule_type": "Full-time",
+        "dental_coverage": true,
+        "paid_time_off": true,
+        "health_insurance": true
+      },
+      "description": "Company Description\n\nRRD is a leading global provider of marketing, packaging, print, and supply chain solutions that elevate engagement across the complete customer journey. The company offers the industry’s most trusted portfolio of creative execution and world-wide business process consulting, with services designed to lower environmental impact. With 22,000 clients, including 93% of the Fortune 100, and 32,000 employees across 28 countries, RRD brings the expertise, execution, and scale designed to transform customer touchpoints into meaningful moments of impact.\n\nJob Description\n\nData Scientist, R.R. Donnelley &amp; Sons Company, Warrenville, IL. Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming languages and visualization software. Build and evaluate Marketing ML models using First &amp; Third Party Customer Data. Create and manage end-to-end projects including analysis design, execution and summarization of results. Develop scalable data pipelines for feature extraction using various cloud services. Identify, clean, analyze and summarize data, potentially from disparate and complex data sources, to facilitate high quality analyses. Prototype and implement advance solutions to enhance existing ML model performance. Create clear documentation of research plans, results, and conclusions. Present research and recommendations based on research findings to audiences of varying level of experience. Collaborate with data engineering and operations teams to productionize work. Automate processes for recurring analyses or other model building activities, focusing on efficiency. Participate in planning, roadmap, and architecture discussions to help evolve our AI processes to improve revenue-generating products.\n\n40 hrs./week, Mon-Fri, 8:30 a.m. - 5:30 p.m.\n\nQualifications\n• Master’s degree in Data Science, Computer Science or related field and two (2) years of experience in a computer\n• occupation.\n\nMust have two (2) years of experience with/in:\n• Programming and sara analysis using Java, Python, Shell Scripting, PySpark, or SASSQL.\n• Databases: PostgreSQL or MySQL.\n• Data Visualization and Business Intelligence: Tableau, AWS QuickSight, Javascript, matplotlib, and\n• seaborn.\n• Big Data Analytics: Pentaho, Snowflake, AWS Redshift, or Hadoop.\n• Cloud Computing: AWS (S3, RDS, SageMaker, Lambda, Step Functions, or Athena).\n• Machine Learning Modeling: Supervised Learning, Unsupervised Learning, Feature Engineering, or Hyperparameter Tuning.\n• Probability and Statistics.\n• Agile Methodology.\n• Version Control: Jenkins or Git.\n• Data Exploration.\n• Data Visualization.\n\nAdditional Information\n\n$125,461.00/yr. In addition to base salary, the total compensation package may also include participation in a bonus, commission or incentive program. RRD’s benefit offerings include medical, dental, and vision coverage, paid time off, disability insurance, 401(k) with company match, life insurance and other voluntary supplemental insurance coverages, plus parental leave, adoption assistance, tuition assistance and employer/partner discounts.\n\n100% Telecommuting is permitted\n\nTo apply, please submit your resume by visiting https://www.rrd.com/about/careers and searching the job code\n\nIL0202 – Data Scientist.\n\nAll your information will be kept confidential according to EEO guidelines.\n\nAll employment offers are contingent upon the successful completion of both a pre-employment background and drug screen.\n\nRRD is an Equal Opportunity Employer, including disability/veterans",
+      "job_highlights": [
+        {
+          "title": "Qualifications",
+          "items": [
+            "Master’s degree in Data Science, Computer Science or related field and two (2) years of experience in a computer",
+            "Must have two (2) years of experience with/in:",
+            "Programming and sara analysis using Java, Python, Shell Scripting, PySpark, or SASSQL",
+            "Databases: PostgreSQL or MySQL",
+            "Data Visualization and Business Intelligence: Tableau, AWS QuickSight, Javascript, matplotlib, and",
+            "seaborn",
+            "Big Data Analytics: Pentaho, Snowflake, AWS Redshift, or Hadoop",
+            "Cloud Computing: AWS (S3, RDS, SageMaker, Lambda, Step Functions, or Athena)",
+            "Machine Learning Modeling: Supervised Learning, Unsupervised Learning, Feature Engineering, or Hyperparameter Tuning",
+            "Probability and Statistics",
+            "Agile Methodology",
+            "Version Control: Jenkins or Git",
+            "Data Exploration",
+            "Data Visualization"
+          ]
+        },
+        {
+          "title": "Benefits",
+          "items": [
+            "$125,461.00/yr",
+            "In addition to base salary, the total compensation package may also include participation in a bonus, commission or incentive program",
+            "RRD’s benefit offerings include medical, dental, and vision coverage, paid time off, disability insurance, 401(k) with company match, life insurance and other voluntary supplemental insurance coverages, plus parental leave, adoption assistance, tuition assistance and employer/partner discounts",
+            "100% Telecommuting is permitted"
+          ]
+        },
+        {
+          "title": "Responsibilities",
+          "items": [
+            "Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming languages and visualization software",
+            "Build and evaluate Marketing ML models using First &amp; Third Party Customer Data",
+            "Create and manage end-to-end projects including analysis design, execution and summarization of results",
+            "Develop scalable data pipelines for feature extraction using various cloud services",
+            "Identify, clean, analyze and summarize data, potentially from disparate and complex data sources, to facilitate high quality analyses",
+            "Prototype and implement advance solutions to enhance existing ML model performance",
+            "Create clear documentation of research plans, results, and conclusions",
+            "Present research and recommendations based on research findings to audiences of varying level of experience",
+            "Collaborate with data engineering and operations teams to productionize work",
+            "Automate processes for recurring analyses or other model building activities, focusing on efficiency",
+            "Participate in planning, roadmap, and architecture discussions to help evolve our AI processes to improve revenue-generating products",
+            "40 hrs./week, Mon-Fri, 8:30 a.m. - 5:30 p.m"
+          ]
+        }
+      ],
+      "apply_options": [
+        {
+          "title": "Smart Recruiters Jobs",
+          "link": "https://jobs.smartrecruiters.com/RRDonnelley/744000089764834-il0202-data-scientist?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "SimplyHired",
+          "link": "https://www.simplyhired.com/job/WS3u4Au_7hiztesYAux3Utw6iT309JM-Jy3edLsnLpfaRpzoKg8RVQ?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Rise - Jobs",
+          "link": "https://joinrise.co/rr-donnelley/il0202-data-scientist-3n4b?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://us.bebee.com/job/b209ac9cb578ce363f3afbd112da831b?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Recruit.net",
+          "link": "https://www.recruit.net/job/il-data-scientist-jobs/0E2596777F865CDD?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Local Job Bulletin",
+          "link": "https://illinois.localjobbulletin.com/seo/job/warrenville/132713991?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobilize",
+          "link": "https://www.jobilize.com/job/us-il-warrenville-il0202-data-scientist-rr-donnelley-hiring-now-job?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJJTDAyMDIg4oCTIERhdGEgU2NpZW50aXN0IiwiY29tcGFueV9uYW1lIjoiUlIgRG9ubmVsbGV5IiwiYWRkcmVzc19jaXR5IjoiV2FycmVudmlsbGUsIElMIiwiaHRpZG9jaWQiOiI3YjFSWWQyamt2RzdRTmZ4QUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJalFtOXpkRzl1TENCTllYTnpZV05vZFhObGRIUnpMQ0JWYm1sMFpXUWdVM1JoZEdWeiIsImhsIjoiZW4ifQ=="
+    },
+    {
+      "title": "Data Scientist (Lead or Senior)",
+      "company_name": "Boeing",
+      "location": "Chicago, IL",
+      "via": "ZipRecruiter",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=BQftQm0i-8rV0eNIAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXEsQrCQAwAUFy7uzhlVNGeCDropoIo3foBJT3DXaQm5ZKhH-FHi2941XdWHW_oCG1kEmdzWDaEL9ACLQlrWcEWntqDEZaYQQXuqmmgxTm7j3YKwWyokzk6xzrqJ6hQr1N4a2__OstYaBzQqdsfdlM9SlrPL0osCVjgmjli0g08mh_h791cjwAAAA&shmds=v1_AdeF8KgK7XWcRbs6f-lUCduC9ddiphm3gGVfni_FAOz-qcW7CA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=BQftQm0i-8rV0eNIAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d021cf285752b100eee533b4714d9cb7dd4a082f40a29b1a72d.jpeg",
+      "extensions": [
+        "3 days ago",
+        "Full-time",
+        "Dental insurance",
+        "Health insurance"
+      ],
+      "detected_extensions": {
+        "posted_at": "3 days ago",
+        "schedule_type": "Full-time",
+        "dental_coverage": true,
+        "health_insurance": true
+      },
+      "description": "Data Scientist (Lead or Senior)\n\nCompany:\nThe Boeing Company\n\nWe are Boeing Technology Innovation (BTI): Boeing's global research and development team creating and implementing innovative technologies that make the impossible possible and enabling the future of aerospace. We are engineers and technicians, skilled scientists, and bold innovators; join us and put your passion, determination, and skill to work building the future!\n\nBoeing is seeking a Data Scientist (Lead or Senior) to join our team in one of the following locations: Seattle, WA; Auburn, WA; Everett, WA; Renton, WA; Berkley, MO; Hazelwood, MO; El Segundo, CA; Huntington Beach, CA; Long Beach, CA; Seal Beach, CA; North Charleston, SC; Ridley Park, PA, Mesa, AZ and Chicago, IL .\n\nThis position involves designing, developing, and implementing business intelligence solutions, which encompass information models, dashboards, metrics, and reports. Additionally, the role demands proficient data engineering skills, including techniques for data extraction, transformation, and loading (ETL) to integrate large and complex datasets from diverse sources. The ideal candidate will excel in both the engineering technical acumen/excellence required for this role while also being an engaging and motivating leader. There will be occasional travel required for this position.\n\nPosition Responsibilities:\n• Support the enterprise-wide technology investment planning process within the LRBP. Analyze investment decisions across the business to clarify investment scenarios\n• Identify, create and monitor R&D metrics\n• Conduct independent assessments of R&D projects and make recommendations to leadership for modifications to improve success of technology transition\n• Drive a clear, connected and consistent approach to the development, communication and execution of the technology strategy\n• Use AI and other tools to better understand the implications of investment decisions\n\nBasic Qualifications (Required Skill/Experience):\n• Bachelors degree\n• 3+ years data engineering experience (SQL, Python, Data Modeling)\n• 3+ years creating data analytics, data visualizations/dashboards (Tableau, PowerBI, R Shiny)\n• Experience with data warehouses, data governance and security\n• Experience analyzing technical data\n• Experience performing parametric estimates\n\nPreferred Qualifications (Desired Skills/Experience):\n• (Level 4): Bachelors and typically 9 or more years' related work experience or an equivalent combination of technical education and experience\n• (Level 5): Bachelors and typically 14 or more years' related work experience or an equivalent combination of technical education and experience\n• Strong understanding of data structure and management\n• Strong understanding of machine learning algorithms, model evaluation, and deployment best practices.\n• Proactively seek information and direction to successfully complete the statement of work.\n• Excellent problem-solving, communication, and collaboration skills.\n• Experience communicating effectively to senior levels of management\n• Additional technical experience including: React, R Studio, Git, Kubernetes, Docker\n• Flexible, reliable, self-motivated team player with ability to work independently\n• Exceptional time management, organizational skills, attention to detail\n• Ability to multi-task and balance multiple projects and priorities\n• Experience with estimating techniques and relationships used in practical applications (e.g. cost models, cost estimating relationships)\n• Experience with statistical software, programming languages and/or databases for the purposes of Cost Estimate Relationship (CER) development and other analysis\n• Experience in one or more of the following: machine learning, language modeling, computer vision, time-series analysis, unsupervised clustering, algorithmic foundations of optimization, multivariate analysis, stochastic models, sampling methods, or data mining\n• Experience with Artificial Intelligence (AI) technologies, particularly Large Language Models (LLMs) which could include prompt engineering\n• Knowledge of Natural Language Processing (NLP) fundamentals\n• Experience with Application Programming Interface (API) design and application\n\nDrug Free Workplace:\n\nBoeingis a Drug Free Workplace where post offer applicants and employees are subject to testing for marijuana, cocaine, opioids, amphetamines, PCP, and alcohol when criteria is met as outlined in our policies.\n\nAt Boeing, we strive to deliver a Total Rewards package that will attract, engage, and retain the top talent. Elements of the Total Rewards package include competitive base pay and variable compensation opportunities.\n\nThe Boeing Company also provides eligible employees with an opportunity to enroll in a variety of benefit programs, generally including health insurance, flexible spending accounts, health savings accounts, retirement savings plans, life and disability insurance programs, and several programs that provide for both paid and unpaid time away from work.\n\nThe specific programs and options available to any given employee may vary depending on eligibility factors such as geographic location, date of hire, and the applicability of collective bargaining agreements.\n\nPay is based upon candidate experience and qualifications, as well as market and business considerations.\n\nSummary pay range for lead (level 4): $135,150 - $195,500\n\nSummary pay range for senior (level 5): $154,700 - $224,250\n\nLanguage Requirements:\nNot Applicable\n\nEducation:\nBachelor's Degree or Equivalent\n\nRelocation:\nRelocation assistance is not a negotiable benefit for this position.\n\nExport Control Requirement:\nThis position must meet export control compliance requirements. To meet export control compliance requirements, a \"U.S. Person\" as defined by 22 C.F.R. 120.15 is required. \"U.S. Person\" includes U.S. Citizen, lawful permanent resident, refugee, or asylee.\n\nSafety Sensitive:\nThis is not a Safety Sensitive Position.\n\nSecurity Clearance:\nThis position does not require a Security Clearance.\n\nVisa Sponsorship:\nEmployer will not sponsor applicants for employment visa status.\n\nContingent Upon Award Program\nThis position is not contingent upon program award\n\nShift:\nShift 1 (United States of America)\n\nStay safe from recruitment fraud! The only way to apply for a position at Boeing is via our Careers website. Learn how to protect yourself from recruitment fraud - Recruitment Fraud Warning\n\nBoeing is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national origin, gender, sexual orientation, gender identity, age, physical or mental disability, genetic factors, military/veteran status or other characteristics protected by law.\n\nEEO is the law\n\nBoeing EEO Policy\n\nRequest an Accommodation\n\nApplicant Privacy\n\nBoeing Participates in E - Verify\n• E-Verify (English)\n• E-Verify (Spanish)\n\nRight to Work Statement\n• Right to Work(English)\n• Right to Work(Spanish)",
+      "job_highlights": [
+        {
+          "title": "Qualifications",
+          "items": [
+            "The ideal candidate will excel in both the engineering technical acumen/excellence required for this role while also being an engaging and motivating leader",
+            "Bachelors degree",
+            "3+ years data engineering experience (SQL, Python, Data Modeling)",
+            "3+ years creating data analytics, data visualizations/dashboards (Tableau, PowerBI, R Shiny)",
+            "Experience with data warehouses, data governance and security",
+            "Experience analyzing technical data",
+            "Experience performing parametric estimates",
+            "Not Applicable",
+            "Bachelor's Degree or Equivalent",
+            "This position must meet export control compliance requirements",
+            "To meet export control compliance requirements, a \"U.S. Person\" as defined by 22 C.F.R. 120.15 is required. \"U.S. Person\" includes U.S. Citizen, lawful permanent resident, refugee, or asylee",
+            "This position does not require a Security Clearance",
+            "E-Verify (Spanish)"
+          ]
+        },
+        {
+          "title": "Benefits",
+          "items": [
+            "Elements of the Total Rewards package include competitive base pay and variable compensation opportunities",
+            "The Boeing Company also provides eligible employees with an opportunity to enroll in a variety of benefit programs, generally including health insurance, flexible spending accounts, health savings accounts, retirement savings plans, life and disability insurance programs, and several programs that provide for both paid and unpaid time away from work",
+            "The specific programs and options available to any given employee may vary depending on eligibility factors such as geographic location, date of hire, and the applicability of collective bargaining agreements",
+            "Summary pay range for lead (level 4): $135,150 - $195,500",
+            "Summary pay range for senior (level 5): $154,700 - $224,250",
+            "Relocation assistance is not a negotiable benefit for this position",
+            "Contingent Upon Award Program",
+            "This position is not contingent upon program award"
+          ]
+        },
+        {
+          "title": "Responsibilities",
+          "items": [
+            "This position involves designing, developing, and implementing business intelligence solutions, which encompass information models, dashboards, metrics, and reports",
+            "Additionally, the role demands proficient data engineering skills, including techniques for data extraction, transformation, and loading (ETL) to integrate large and complex datasets from diverse sources",
+            "There will be occasional travel required for this position",
+            "Support the enterprise-wide technology investment planning process within the LRBP",
+            "Analyze investment decisions across the business to clarify investment scenarios",
+            "Identify, create and monitor R&D metrics",
+            "Conduct independent assessments of R&D projects and make recommendations to leadership for modifications to improve success of technology transition",
+            "Drive a clear, connected and consistent approach to the development, communication and execution of the technology strategy",
+            "Use AI and other tools to better understand the implications of investment decisions"
+          ]
+        }
+      ],
+      "apply_options": [
+        {
+          "title": "ZipRecruiter",
+          "link": "https://www.ziprecruiter.com/c/Boeing/Job/Data-Scientist-(Lead-or-Senior)/-in-Chicago,IL?jid=8dc29c110271a29f&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobright",
+          "link": "https://jobright.ai/jobs/info/68fa8078edd190144238d474?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCAoTGVhZCBvciBTZW5pb3IpIiwiY29tcGFueV9uYW1lIjoiQm9laW5nIiwiYWRkcmVzc19jaXR5IjoiQ2hpY2FnbywgSUwiLCJodGlkb2NpZCI6IkJRZnRRbTBpLThyVjBlTklBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lqUW05emRHOXVMQ0JOWVhOellXTm9kWE5sZEhSekxDQlZibWwwWldRZ1UzUmhkR1Z6IiwiaGwiOiJlbiJ9"
+    },
+    {
+      "title": "Data Scientist - Analytics Engineer",
+      "company_name": "Fifth Third Bank",
+      "location": "Chicago, IL",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=_7wq4Jl0qbTfCk29AAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXLPQ7CMAxAYbH2CCx4RtAgJJYy8S8QG-yVG0JiCHZVeyhX4bTA8oZPesVnUFRbNISLp8BGajCFFWN-G3mFHUfiELofnqQBDdj5BMJwEIk5DJfJrNXKOdVcRjX8XaWXlxMOjfTuIY3-U2vCLrQZLdTzxawvW47j0Z7uluCaqLvBGvkJxLBJ5DHKBI7nLxTDrBSdAAAA&shmds=v1_AdeF8KiFPD-Ob9bwgh7rZLcpXr5ut0eSaWORRRIqsMl5GtY1-A&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=_7wq4Jl0qbTfCk29AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d02ae28dc4e0e98889b82f3994a5cbe20e74e28e42e6b397497.jpeg",
+      "extensions": [
+        "2 days ago",
+        "80.5K–169K a year",
+        "Full-time",
+        "Health insurance"
+      ],
+      "detected_extensions": {
+        "posted_at": "2 days ago",
+        "salary": "80.5K–169K a year",
+        "schedule_type": "Full-time",
+        "health_insurance": true
+      },
+      "description": "Make banking a Fifth Third better®\n\nWe connect great people to great opportunities. Are you ready to take the next step? Discover a career in banking at Fifth Third Bank.\n\nGeneral Function\n\nLeads efforts to develop, monitor and maintain processes, frameworks, and tools ensuring reliability and scalability to support advanced analytics, predictive modeling, machine learning, and decision-making. Focuses on engineering data products and implementing automated processes that enable analytic product development. Works with business and technology teams through consultative partnerships to define data strategy, explore new tools, establish best practices, and enable technical capabilities across the team.\n\nResponsible and accountable for risk by openly exchanging ideas and opinions, elevating concerns, and personally following policies and procedures as defined. Accountable for always doing the right thing for customers and colleagues, and ensures that actions and behaviors drive a positive customer experience. While operating within the Bank's risk appetite, achieves results by consistently identifying, assessing, managing, monitoring, and reporting risks of all types.\n\nEssential Duties And Responsibilities\n• Defines and implements standards for data strategy, code quality, and lifecycle management while providing technical guidance and mentorship on automation, data engineering, and best practices.\n• Designs, builds and maintains large and complex information sets optimized for performance and reliability; Integrates and extracts relevant information from large amounts of both structured and unstructured data (internal and external) to enable analytical solutions.\n• Develops reusable frameworks, APIs, and tools that empower analysts and data scientists to work efficiently.\n• Seeks out and identifies ad hoc, manual or fragmented processes and transforms them into automated, reliable, deployable solutions using modern practices.\n• Partners with key stakeholders to understand business needs, translates business strategy and goals into manageable problems, and formulates, communicates, and gains buy in for solutions with well defined, measurable outcomes.\n• Produces ad hoc reporting and analytics to support requests from the Bank's various lines of business.\n• Provides input into the creation of detailed project plans, work assignments, target dates and other aspects of assigned projects.\n\nMinimum Knowledge, Skills And Abilities Required\n• Bachelor's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field. Advanced degrees preferred, but not required.\n• Typically requires minimum of 4-5 years work experience.\n• Database and analytical experience required; proficiency in Python, dbt, SQL, SAS preferred, but not required.\n• Excellent written and oral communications skills.\n• Ability to effectively manage time.\n• Independent and highly self-motivated.\n• Ability to communicate effectively.\n• Strong PC skills including Microsoft Office (Word, Excel, Access, PowerPoint).\n\nData Scientist - Analytics Engineer\n\nTotal Base Pay Range 80,500.00 - 169,100.00 USD Annual\n\nAt Fifth Third, we understand the importance of recognizing our employees for the role they play in improving the lives of our customers, communities and each other. Our Total Rewards include comprehensive benefits and differentiated compensation offerings to give each employee the opportunity to be their best every day.\n\nThe base salary for this position is reflective of the range of salary levels for all roles within this pay grade across the U.S. Individual salaries within this range will vary based on factors such as role, relevant skillset, relevant experience, education and geographic location. In addition to the base salary, this role is eligible to participate in an incentive compensation plan, with any such payment based upon company, line of business and/or individual performance.\n\nOur extensive benefits programs are designed to support the individual needs of our employees and their families, encompassing physical, financial, emotional and social well-being. You can learn more about those programs on our 53.com Careers page at: https://www.53.com/content/fifth-third/en/careers/benefits.html or by consulting with your talent acquisition partner.\n\nLOCATION -- Cincinnati, Ohio 45202\n\nAttention search firms and staffing agencies: do not submit unsolicited resumes for this posting. Fifth Third does not accept resumes from any agency that does not have an active agreement with Fifth Third. Any unsolicited resumes – no matter how they are submitted – will be considered the property of Fifth Third and Fifth Third will not be responsible for any associated fee.\n\nFifth Third Bank, National Association is proud to have an engaged and inclusive culture and to promote and ensure equal employment opportunity in all employment decisions regardless of race, color, gender, national origin, religion, age, disability, sexual orientation, gender identity, military status, veteran status or any other legally protected status.",
+      "job_highlights": [
+        {
+          "title": "Qualifications",
+          "items": [
+            "Bachelor's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field",
+            "Data Scientist - Analytics Engineer"
+          ]
+        },
+        {
+          "title": "Benefits",
+          "items": [
+            "Total Base Pay Range 80,500.00 - 169,100.00 USD Annual",
+            "The base salary for this position is reflective of the range of salary levels for all roles within this pay grade across the U.S",
+            "Individual salaries within this range will vary based on factors such as role, relevant skillset, relevant experience, education and geographic location",
+            "In addition to the base salary, this role is eligible to participate in an incentive compensation plan, with any such payment based upon company, line of business and/or individual performance",
+            "Our extensive benefits programs are designed to support the individual needs of our employees and their families, encompassing physical, financial, emotional and social well-being"
+          ]
+        },
+        {
+          "title": "Responsibilities",
+          "items": [
+            "Leads efforts to develop, monitor and maintain processes, frameworks, and tools ensuring reliability and scalability to support advanced analytics, predictive modeling, machine learning, and decision-making",
+            "Focuses on engineering data products and implementing automated processes that enable analytic product development",
+            "Works with business and technology teams through consultative partnerships to define data strategy, explore new tools, establish best practices, and enable technical capabilities across the team",
+            "Responsible and accountable for risk by openly exchanging ideas and opinions, elevating concerns, and personally following policies and procedures as defined",
+            "Accountable for always doing the right thing for customers and colleagues, and ensures that actions and behaviors drive a positive customer experience",
+            "While operating within the Bank's risk appetite, achieves results by consistently identifying, assessing, managing, monitoring, and reporting risks of all types",
+            "Defines and implements standards for data strategy, code quality, and lifecycle management while providing technical guidance and mentorship on automation, data engineering, and best practices",
+            "Designs, builds and maintains large and complex information sets optimized for performance and reliability; Integrates and extracts relevant information from large amounts of both structured and unstructured data (internal and external) to enable analytical solutions",
+            "Develops reusable frameworks, APIs, and tools that empower analysts and data scientists to work efficiently",
+            "Seeks out and identifies ad hoc, manual or fragmented processes and transforms them into automated, reliable, deployable solutions using modern practices",
+            "Partners with key stakeholders to understand business needs, translates business strategy and goals into manageable problems, and formulates, communicates, and gains buy in for solutions with well defined, measurable outcomes",
+            "Produces ad hoc reporting and analytics to support requests from the Bank's various lines of business",
+            "Provides input into the creation of detailed project plans, work assignments, target dates and other aspects of assigned projects"
+          ]
+        }
+      ],
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://www.linkedin.com/jobs/view/data-scientist-analytics-engineer-at-fifth-third-bank-4318637313?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Built In Chicago",
+          "link": "https://www.builtinchicago.org/job/data-scientist-analytics-engineer/7482408?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "ZipRecruiter",
+          "link": "https://www.ziprecruiter.com/c/Fifth-Third/Job/Data-Scientist-Analytics-Engineer/-in-Chicago,IL?jid=2aa99cd60255baf0&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobright",
+          "link": "https://jobright.ai/jobs/info/68fc2a114129dd33cd13963e?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LocalJobs.com",
+          "link": "https://www.localjobs.com/job/chicago-il-data-scientist-analytics-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "EarnBetter",
+          "link": "https://earnbetter.com/app/job/01K8F3J446BA36A8K1DFKE0KZ5/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "IHireTechnology",
+          "link": "https://www.ihiretechnology.com/jobs/view/498163700?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Snagajob",
+          "link": "https://www.snagajob.com/jobs/1179133200?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCAtIEFuYWx5dGljcyBFbmdpbmVlciIsImNvbXBhbnlfbmFtZSI6IkZpZnRoIFRoaXJkIEJhbmsiLCJhZGRyZXNzX2NpdHkiOiJDaGljYWdvLCBJTCIsImh0aWRvY2lkIjoiXzd3cTRKbDBxYlRmQ2syOUFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSWpRbTl6ZEc5dUxDQk5ZWE56WVdOb2RYTmxkSFJ6TENCVmJtbDBaV1FnVTNSaGRHVnoiLCJobCI6ImVuIn0="
+    },
+    {
+      "title": "Data Scientist",
+      "company_name": "KEYENCE",
+      "location": "Itasca, IL",
+      "via": "Careers At Keyence Corporation - Keyence",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=644PZJDTIE4his3xAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXEsQrCMBAA0L27i9MtLqKJCC461iBVcXFyKpdwJJGYC70bCv68-IbXfbvVGRXhGTJVzaKwhSt7EMIpJOAKF-ZYaHlKqk2O1ooUE0VRczCBP5YreZ7tm738GyXhRK2g0rg_7GbTalwvbu7lHr2DXGFQlIAbGO4_ATJDp30AAAA&shmds=v1_AdeF8Kgg6ohccx8G6k0_eFnCUz27x9UVIr0KJFLxbi0KavRX1w&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=644PZJDTIE4his3xAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d02f1c541353861701d46614d55813e6c773410fbcc4185f47e.png",
+      "extensions": [
+        "10 days ago",
+        "Full-time",
+        "Health insurance",
+        "Dental insurance",
+        "Paid time off"
+      ],
+      "detected_extensions": {
+        "posted_at": "10 days ago",
+        "schedule_type": "Full-time",
+        "health_insurance": true,
+        "dental_coverage": true,
+        "paid_time_off": true
+      },
+      "description": "🚀 Join KEYENCE as an Entry-Level Data Scientist\n\n📍 Location: Keyence U.S. Headquarters – Itasca, IL\n\n💰 Total Compensation (Base + Bonus): $104,010\n\nAs a Data Scientist, you’ll be part of the Data Science arm of the Data Analytics and Governance team, helping to drive innovation and efficiency across the business. You’ll develop automation solutions, optimize infrastructure, and build analytical models that inform strategy and uncover new opportunities.\n• Optimize and manage relational databases\n• Maintain and enhance AWS cloud infrastructure\n• Develop automation solutions for complex business challenges\n• Build and deploy analytical models using DataIku\n• Support additional projects and initiatives as assigned\n\n🎓 Qualifications\n• Bachelor’s degree in Computer Science, Data Science, Informatics, Statistics, Math, or related field\n• 1–2 years of experience in data science or advanced analytics\n• Experience with AWS cloud infrastructure\n• Proficiency in SQL, Python or R\n• Experience with machine learning model development and optimization\n• Strong organizational skills and attention to detail\n• Self-motivated with a proactive approach to learning\n• Familiarity with Linux troubleshooting, Scala, HTML, Java, Tableau, SSH, and VPCs is a plus\n\n💼 What We Offer\n• Base Salary: $66,300\n• Bonus Target: $37,710 annually (performance-based), paid quarterly\n• Benefits: Medical, dental, vision, 401K match, ~4 weeks PTO in first full year\n• Career Growth: Promote-from-within culture with base and bonus increases\n\n🌍 Why KEYENCE?\n• Recognized by Forbes as one of the World’s Most Innovative Companies\n• A global leader in factory automation and quality assurance solutions\n• Operating profit of over 40% for 25 consecutive years\n• A culture that invests in your success from day one\n\nKEYENCE is an at-will, Equal Opportunity Employer.",
+      "job_highlights": [
+        {
+          "title": "Qualifications",
+          "items": [
+            "Bachelor’s degree in Computer Science, Data Science, Informatics, Statistics, Math, or related field",
+            "1–2 years of experience in data science or advanced analytics",
+            "Experience with AWS cloud infrastructure",
+            "Proficiency in SQL, Python or R",
+            "Experience with machine learning model development and optimization",
+            "Strong organizational skills and attention to detail",
+            "Self-motivated with a proactive approach to learning"
+          ]
+        },
+        {
+          "title": "Benefits",
+          "items": [
+            "💰 Total Compensation (Base + Bonus): $104,010",
+            "Base Salary: $66,300",
+            "Bonus Target: $37,710 annually (performance-based), paid quarterly",
+            "Benefits: Medical, dental, vision, 401K match, ~4 weeks PTO in first full year",
+            "Career Growth: Promote-from-within culture with base and bonus increases",
+            "Operating profit of over 40% for 25 consecutive years",
+            "A culture that invests in your success from day one"
+          ]
+        },
+        {
+          "title": "Responsibilities",
+          "items": [
+            "As a Data Scientist, you’ll be part of the Data Science arm of the Data Analytics and Governance team, helping to drive innovation and efficiency across the business",
+            "You’ll develop automation solutions, optimize infrastructure, and build analytical models that inform strategy and uncover new opportunities",
+            "Optimize and manage relational databases",
+            "Maintain and enhance AWS cloud infrastructure",
+            "Develop automation solutions for complex business challenges",
+            "Build and deploy analytical models using DataIku",
+            "Support additional projects and initiatives as assigned"
+          ]
+        }
+      ],
+      "apply_options": [
+        {
+          "title": "Careers At Keyence Corporation - Keyence",
+          "link": "https://careers.keyence.com/job/Itasca-Data-Scientist-IL-60143/1318832000/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://www.indeed.com/viewjob?jk=28c6d93271f3a3c0&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "ZipRecruiter",
+          "link": "https://www.ziprecruiter.com/c/Keyence-Corporation/Job/Data-Scientist/-in-Itasca,IL?jid=3aca48b0a86aae56&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com/job-listing/data-scientist-keyence-JV_IC1128879_KO0,14_KE15,22.htm?jl=1009874560660&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://jooble.org/jdp/-1171638235097669414?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://us.bebee.com/job/1bab405efd25116f52c66f009a75fb3b?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Career.io",
+          "link": "https://career.io/job/data-scientist-itasca-keyence-corp-2107dd8329065ea46b9c01285e789126?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://www.linkedin.com/jobs/view/data-scientist-at-keyence-corporation-4288275675?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCIsImNvbXBhbnlfbmFtZSI6IktFWUVOQ0UiLCJhZGRyZXNzX2NpdHkiOiJJdGFzY2EsIElMIiwiaHRpZG9jaWQiOiI2NDRQWkpEVElFNGhpczN4QUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJalFtOXpkRzl1TENCTllYTnpZV05vZFhObGRIUnpMQ0JWYm1sMFpXUWdVM1JoZEdWeiIsImhsIjoiZW4ifQ=="
+    },
+    {
+      "title": "*Data Scientist",
+      "company_name": "Zurich Insurance Company Ltd.",
+      "location": "Schaumburg, IL",
+      "via": "Zurich Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=74M2we0ZqUkK4iIoAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXNsQrCMBCAYVz7CE43ORRNRHDRUUEq3dxcyiWGJNLmQu4C9UV8Xuvyj9_ffFfNpr2iIDxsdEkiC-zgTgbYYbEBKMGNyI9ufQ4imU9aM4_Ks6BEqyxNmpIzNOs3Gf5n4IDF5RHFDYfjflY5-VY_a4kL1yWuBZN1cKEpY_pALy8FMS3_gHUytfgtdP0PmEfsoJkAAAA&shmds=v1_AdeF8Kg9-zzUJUkdP-wq_v8VFh3KgUiZHBDLwBYiNm7UzXAMYQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=74M2we0ZqUkK4iIoAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d02b2455f5d581755cbe00fa69384cc33187312ad08e5d53026.png",
+      "extensions": [
+        "9 days ago",
+        "Full-time",
+        "Health insurance"
+      ],
+      "detected_extensions": {
+        "posted_at": "9 days ago",
+        "schedule_type": "Full-time",
+        "health_insurance": true
+      },
+      "description": "Zurich (Schaumburg, IL) seeks a Data Scientist to use a combination of statistical analysis, data science, machine learning, and artificial intelligence techniques to solve our business partners’ most pressing problems and help our customers better understand their risks. Specific duties include: develop & validate supervised & unsupervised learning models, create machine learning and AI models, and use other statistical techniques to solve business problems; design and develop data science, machine learning, and AI-based systems to deliver meaningful technology to the business; contribute to the development of a strategy on how to use the model/solution to generate impact; collaborate with business stakeholders to understand their challenges and develop an analytical solution that creates business impact; contribute to the effort for team to democratize data by consolidating, integrating, cleansing, and minimally curating operational production system data and external data for insight generation; perform exploratory analysis which includes understanding the key statistical metrics on data columns, determining the granularity of the data, & assessing any related merge keys for combining the data; develop a production, end to end solution for deployment, working closely with Data Engineers and MLOps teams; contribute to the development of monitoring framework to ensure the tool is performing as intended; support stakeholders after deployment to ensure impact is achieved; contribute to the development and maintenance of best practices. Option to work remotely from anywhere within the state of IL.\n\nPosition requires a Master’s degree, or foreign equivalent, in Computer Science, Business Analytics, or a closely related field of study, plus 4 years of experience in the job offered, or as a Lead Data Science Analyst, Lead Data Scientist, or similar position using statistical analysis, data science, machine learning, and artificial intelligence techniques to solve business problems and understand risks. Must have 4 years of experience with each of the following: using statistical analysis and data science techniques to solve business problems and understand risks; working with ML algorithms including regression, classification, clustering, and decision trees; working with data science tools and libraries including Python and SQL; working with Cloud platforms including AWS and Google Cloud; doing dashboard reporting using Tableau; communicating with business unit stakeholders and cross-functional teams to deliver data results; and working with underpinnings of theory involving statistical modeling concept. Must also have 2 years of experience with each of the following: doing NLP tasks including document classification, entity extraction, and summarization; using machine learning, and artificial intelligence techniques; and working with data science tools and libraries including Pandas, NumPy, and Scikit-learn. Option to work remotely from anywhere within the state of IL.\n\nFull time position. Apply by submitting your resumes at Zurichna.com/en/careers, Job ID: 127464\n\nAt Zurich, compensation for roles is influenced by a variety of factors, including but not limited to the specific office location, role, skill set, and level of experience. In compliance with local laws, Zurich commits to providing a fair and reasonable compensation range for each role. For more information about our Total Rewards, please click here. Additional rewards may encompass short-term incentive bonuses and merit increases. We encourage candidates with salary expectations beyond the provided range to apply, as they will be considered based on their experience, skills, and education. The salary indicated represents a nationwide market range and has not been adjusted for geographic differentials pertaining to the location where the position may be filled. The proposed salary range for this position is $142,210.\n\nAs an insurance company, Zurich is subject to 18 U.S. Code § 1033.\n\nA future with Zurich. What can go right when you apply at Zurich?\n\nNow is the time to move forward and make a difference. At Zurich, we want you to share your unique perspectives, experiences and ideas so we can grow and drive sustainable change together. As part of a leading global organization, Zurich North America has over 150 years of experience managing risk and supporting resilience. Today, Zurich North America is a leading provider of commercial property-casualty insurance solutions and a wide range of risk management products and services for businesses and individuals. We serve more than 25 industries, from agriculture to technology, and we insure 90% of the Fortune 500®. Our growth strategy is not limited to our business. As an employer, we strive to provide ongoing career development opportunities, and we foster an environment where voices are diverse, behaviors are inclusive, actions drive equity, and our people feel a sense of belonging. Be a part of the next evolution of the insurance industry. Join us in building a brighter future for our colleagues, our customers and the communities we serve. Zurich maintains a comprehensive employee benefits package for employees as well as eligible dependents and competitive compensation. Please click here to learn more.\n\nZurich in North America is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race/ethnicity, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status.\n\nZurich does not accept unsolicited resumes from search firms or employment agencies. Any unsolicited resume will become the property of Zurich American Insurance. If you are a preferred vendor, please use our Recruiting Agency Portal for resume submission.\n\nLocation(s): AM - Schaumburg\nRemote Working: Yes\nSchedule: Full Time\nEmployment Sponsorship Offered: No\n\nLinkedin Recruiter Tag: #LI-DNI #NAAIA",
+      "apply_options": [
+        {
+          "title": "Zurich Careers",
+          "link": "https://www.careers.zurich.com/job/Schaumburg-Data-Scientist-IL-60159/1326152057/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "ZipRecruiter",
+          "link": "https://www.ziprecruiter.com/c/Zurich-Insurance-Group/Job/%2AData-Scientist/-in-Schaumburg,IL?jid=52ad44e85c6ebf56&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Bandana.com",
+          "link": "https://bandana.com/jobs/34e532a5-7866-4bb1-bbce-e192b530ccdc?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Ladders",
+          "link": "https://www.theladders.com/job/data-scientist-zurichinsurancegroup-schaumburg-il_83478969?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Talents By Vaia",
+          "link": "https://talents.vaia.com/companies/zurich-56-company-ltd/data-scientist-25700886/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "KHON2 Jobs",
+          "link": "https://jobs.khon2.com/jobs/data-scientist-schaumburg-illinois/2428709924-2/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LazyApply",
+          "link": "https://lazyapply.com/jobpreview/data-scientist-zurichinsurancegroup-schaumburg-il_82314700?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobcase",
+          "link": "https://www.jobcase.com/jobs/view/n/U-123223174926?jlsrc=3&utm_term=*Data+Scientist&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiIqRGF0YSBTY2llbnRpc3QiLCJjb21wYW55X25hbWUiOiJadXJpY2ggSW5zdXJhbmNlIENvbXBhbnkgTHRkLiIsImFkZHJlc3NfY2l0eSI6IlNjaGF1bWJ1cmcsIElMIiwiaHRpZG9jaWQiOiI3NE0yd2UwWnFVa0s0aUlvQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJalFtOXpkRzl1TENCTllYTnpZV05vZFhObGRIUnpMQ0JWYm1sMFpXUWdVM1JoZEdWeiIsImhsIjoiZW4ifQ=="
+    },
+    {
+      "title": "IL0202 – Data Scientist",
+      "company_name": "RR Donnelley",
+      "location": "Anywhere",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=uDh2aOLQBoiPN57yAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXHsQrCMBAAUFz7CS7eLNqEgouuBal0qoNjScPRRuJdyB1SNz9B8A_9EnV58IrXorBNaytbwef5htqpg7MPSBpEYQsnHkDQZT8BExyZx4jLw6SaZG-MSCxHUafBl55vhgkHns2VB_nTy-QypugU-2pn5zLRuF51HdRMhDHiAwLBxeWMdA-_b6Bpv-JN9s2TAAAA&shmds=v1_AdeF8KhTTE74Rwz0t_0kaEKJvchn-FyNZQrXDGzCS2sGYqXdNA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=uDh2aOLQBoiPN57yAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d02b84347526c462ba38e2c5dc59c3ab8b48d01b25faed8ad40.jpeg",
+      "extensions": [
+        "3 days ago",
+        "Work from home",
+        "Full-time",
+        "Paid time off",
+        "Health insurance",
+        "Dental insurance"
+      ],
+      "detected_extensions": {
+        "posted_at": "3 days ago",
+        "work_from_home": true,
+        "schedule_type": "Full-time",
+        "paid_time_off": true,
+        "health_insurance": true,
+        "dental_coverage": true
+      },
+      "description": "Company Description\n\nRRD is a leading global provider of marketing, packaging, print, and supply chain solutions that elevate engagement across the complete customer journey. The company offers the industry’s most trusted portfolio of creative execution and world-wide business process consulting, with services designed to lower environmental impact. With 22,000 clients, including 93% of the Fortune 100, and 32,000 employees across 28 countries, RRD brings the expertise, execution, and scale designed to transform customer touchpoints into meaningful moments of impact.\n\nJob Description\n\nData Scientist, R.R. Donnelley & Sons Company, Warrenville, IL. Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming languages and visualization software. Build and evaluate Marketing ML models using First & Third Party Customer Data. Create and manage end-to-end projects including analysis design, execution and summarization of results. Develop scalable data pipelines for feature extraction using various cloud services. Identify, clean, analyze and summarize data, potentially from disparate and complex data sources, to facilitate high quality analyses. Prototype and implement advance solutions to enhance existing ML model performance. Create clear documentation of research plans, results, and conclusions. Present research and recommendations based on research findings to audiences of varying level of experience. Collaborate with data engineering and operations teams to productionize work. Automate processes for recurring analyses or other model building activities, focusing on efficiency. Participate in planning, roadmap, and architecture discussions to help evolve our AI processes to improve revenue-generating products.\n\n40 hrs./week, Mon-Fri, 8:30 a.m. - 5:30 p.m.\n\nQualifications\n• Master’s degree in Data Science, Computer Science or related field and two (2) years of experience in a computer\n• occupation.\n\nMust Have Two (2) Years Of Experience With/in\n• Programming and sara analysis using Java, Python, Shell Scripting, PySpark, or SASSQL.\n• Databases: PostgreSQL or MySQL.\n• Data Visualization and Business Intelligence: Tableau, AWS QuickSight, Javascript, matplotlib, and\n• seaborn.\n• Big Data Analytics: Pentaho, Snowflake, AWS Redshift, or Hadoop.\n• Cloud Computing: AWS (S3, RDS, SageMaker, Lambda, Step Functions, or Athena).\n• Machine Learning Modeling: Supervised Learning, Unsupervised Learning, Feature Engineering, or Hyperparameter Tuning.\n• Probability and Statistics.\n• Agile Methodology.\n• Version Control: Jenkins or Git.\n• Data Exploration.\n• Data Visualization.\n\nAdditional Information\n\n$125,461.00/yr. In addition to base salary, the total compensation package may also include participation in a bonus, commission or incentive program. RRD’s benefit offerings include medical, dental, and vision coverage, paid time off, disability insurance, 401(k) with company match, life insurance and other voluntary supplemental insurance coverages, plus parental leave, adoption assistance, tuition assistance and employer/partner discounts.\n\n100% Telecommuting is permitted\n\nTo apply, please submit your resume by visiting https://www.rrd.com/about/careers and searching the job code\n\nIL0202 – Data Scientist.\n\nAll your information will be kept confidential according to EEO guidelines.\n\nAll employment offers are contingent upon the successful completion of both a pre-employment background and drug screen.\n\nRRD is an Equal Opportunity Employer, including disability/veterans",
+      "job_highlights": [
+        {
+          "title": "Qualifications",
+          "items": [
+            "Master’s degree in Data Science, Computer Science or related field and two (2) years of experience in a computer",
+            "Must Have Two (2) Years Of Experience With/in",
+            "Programming and sara analysis using Java, Python, Shell Scripting, PySpark, or SASSQL",
+            "Databases: PostgreSQL or MySQL",
+            "Data Visualization and Business Intelligence: Tableau, AWS QuickSight, Javascript, matplotlib, and",
+            "seaborn",
+            "Big Data Analytics: Pentaho, Snowflake, AWS Redshift, or Hadoop",
+            "Cloud Computing: AWS (S3, RDS, SageMaker, Lambda, Step Functions, or Athena)",
+            "Machine Learning Modeling: Supervised Learning, Unsupervised Learning, Feature Engineering, or Hyperparameter Tuning",
+            "Probability and Statistics",
+            "Agile Methodology",
+            "Version Control: Jenkins or Git",
+            "Data Exploration",
+            "Data Visualization"
+          ]
+        },
+        {
+          "title": "Benefits",
+          "items": [
+            "$125,461.00/yr",
+            "In addition to base salary, the total compensation package may also include participation in a bonus, commission or incentive program",
+            "RRD’s benefit offerings include medical, dental, and vision coverage, paid time off, disability insurance, 401(k) with company match, life insurance and other voluntary supplemental insurance coverages, plus parental leave, adoption assistance, tuition assistance and employer/partner discounts",
+            "100% Telecommuting is permitted"
+          ]
+        },
+        {
+          "title": "Responsibilities",
+          "items": [
+            "Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming languages and visualization software",
+            "Build and evaluate Marketing ML models using First & Third Party Customer Data",
+            "Create and manage end-to-end projects including analysis design, execution and summarization of results",
+            "Develop scalable data pipelines for feature extraction using various cloud services",
+            "Identify, clean, analyze and summarize data, potentially from disparate and complex data sources, to facilitate high quality analyses",
+            "Prototype and implement advance solutions to enhance existing ML model performance",
+            "Create clear documentation of research plans, results, and conclusions",
+            "Present research and recommendations based on research findings to audiences of varying level of experience",
+            "Collaborate with data engineering and operations teams to productionize work",
+            "Automate processes for recurring analyses or other model building activities, focusing on efficiency",
+            "Participate in planning, roadmap, and architecture discussions to help evolve our AI processes to improve revenue-generating products",
+            "40 hrs./week, Mon-Fri, 8:30 a.m. - 5:30 p.m"
+          ]
+        }
+      ],
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://www.linkedin.com/jobs/view/il0202-%E2%80%93-data-scientist-at-rr-donnelley-4331336561?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://www.indeed.com/viewjob?jk=4255ffb4b373073a&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com/job-listing/il0202-data-scientist-rr-donnelley-JV_IC1128993_KO0,21_KE22,34.htm?jl=1009917599295&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Himalayas.app",
+          "link": "https://himalayas.app/companies/rr-donnelley/jobs/il0202-data-scientist?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Talents By Vaia",
+          "link": "https://talents.vaia.com/companies/ziprecruiter/data-scientist-3313719-27098900/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJJTDAyMDIg4oCTIERhdGEgU2NpZW50aXN0IiwiY29tcGFueV9uYW1lIjoiUlIgRG9ubmVsbGV5IiwiYWRkcmVzc19jaXR5IjoiV2FycmVudmlsbGUsIElMIiwiaHRpZG9jaWQiOiJ1RGgyYU9MUUJvaVBONTd5QUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJalFtOXpkRzl1TENCTllYTnpZV05vZFhObGRIUnpMQ0JWYm1sMFpXUWdVM1JoZEdWeiIsImhsIjoiZW4ifQ=="
+    },
+    {
+      "title": "Senior Data Scientist - Team Lead (Hybrid)",
+      "company_name": "AbbVie",
+      "location": "North Chicago, IL",
+      "via": "Abbvie Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=D6s3fCnlkNE1Wjc-AAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXIvQrCMBAAYFz7CLrcqKKtCC46FQV_KC4V13JJj-SkzZXkhvowvqu6fMOXfSZZWVNgiXBCRagtU1BOCmt4EPZQEbYwv7xN5Hbxy5sYSITRepAAZxHX0fTgVYe0L4qUutwlRWWbW-kLCWRkLF5i0p8meYw0dKjUbHebMR-CW85KY55MwAHuEtXD0bNFJyu4Vl-h1dm6oAAAAA&shmds=v1_AdeF8Kh88nJ-CSGylz24dlhzeYW1tvw7PautvAZVnZpkKcWNJQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=D6s3fCnlkNE1Wjc-AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d020349e72dd187dbd02919f3d800b827914ef0332f5fead816.jpeg",
+      "extensions": [
+        "6 days ago",
+        "Full-time",
+        "Health insurance",
+        "Dental insurance",
+        "Paid time off"
+      ],
+      "detected_extensions": {
+        "posted_at": "6 days ago",
+        "schedule_type": "Full-time",
+        "health_insurance": true,
+        "dental_coverage": true,
+        "paid_time_off": true
+      },
+      "description": "Company Description\n\nAbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas – immunology, oncology, neuroscience, and eye care – and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at www.abbvie.com. Follow @abbvie on X, Facebook, Instagram, YouTube, LinkedIn and Tik Tok.\n\nJob Description\n\nConceive, design and implement new business technology solutions that solve significant scientific or business problems through the integration, visualization, and analysis of large and complex data. Generate new proposals and lead those efforts. Investigate, identify, develop, and optimize new methods, algorithms, and technologies to derive novel, competitive insights from disparate data sources or drive productivity and efficiency gains throughout multiple business areas. Act as a lead data scientist in his/her area of expertise and critically evaluate relevant scientific and technological advances and integrate this knowledge into new business technology solutions.\n\nThis position will be onsite in Lake County 3 days a week.\n\nResponsibilities\n• Conceive, design and implement new business technology solutions that solve significant scientific or business problems through the integration, visualization, and analysis of large and complex data.\n• Demonstrate the ability to resolve key project hurdles and assumptions by effectively utilizing available information and technical expertise.\n• Demonstrate high proficiency across a wide range of technologies related to the storage, transfer, integration, visualization, and analysis of large and complex data sets. Broad expertise in software development, data warehousing, statistics, and machine learning.\n• Demonstrate deep knowledge of the pharmaceutical and healthcare business, and utilize this knowledge in the rapid advancement of agile, impactful, and cost-effective solutions\n• Highly autonomous and productive in performing activities, requiring only minimal direction from or interaction with supervisor.\n• Seize opportunities to pursue relevant leads that are in line with the group’s strategy.\n• Proactively seek out new information and technologies in the literature/public domain and incorporate into individual project(s) as well as the overall program\n• May mentor/supervise a team of one or more and guide and evaluate the performance of those individuals; is accountable for the effective performance of the team/individuals.\n• A primary author of publications and presentations.\n• Understand and adhere to corporate standards regarding applicable Corporate and Divisional Policies, including code of conduct, safety, GxP compliance, and data security.\n\nQualifications\n• Bachelor’s Degree with 7 years’ experience; Master’s Degree with 6 years’ experience’ PhD with 2 years’ experience. Background in life sciences or work experience in the pharmaceutical industry preferred.\n• Must have experience with AI, LLM or Agentic AI\n• Experience with junior data scientist mentorship or management is preferred.\n• Possess thorough theoretical and practical understanding of own discipline.\n• Proven implementation of creative technology solutions that advanced the business.\n• Excellent written and oral English communication skills.\n\nAdditional Information\n\nApplicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law: ​\n• The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on many factors including geographic location, and we may ultimately pay more or less than the posted range. This range may be modified in the future. ​\n• We offer a comprehensive package of benefits including paid time off (vacation, holidays, sick), medical/dental/vision insurance and 401(k) to eligible employees.​\n• This job is eligible to participate in our short-term incentive programs. ​\n• This job is eligible to participate in our long-term incentive programs​\n\nNote: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law.\n\nAbbVie is an equal opportunity employer and is committed to operating with integrity, driving innovation, transforming lives and serving our community.  Equal Opportunity Employer/Veterans/Disabled.\n\nUS & Puerto Rico only - to learn more, visit https://www.abbvie.com/join-us/equal-employment-opportunity-employer.html\n\nUS & Puerto Rico applicants seeking a reasonable accommodation, click here to learn more:\n\nhttps://www.abbvie.com/join-us/reasonable-accommodations.html",
+      "job_highlights": [
+        {
+          "title": "Qualifications",
+          "items": [
+            "Broad expertise in software development, data warehousing, statistics, and machine learning",
+            "Demonstrate deep knowledge of the pharmaceutical and healthcare business, and utilize this knowledge in the rapid advancement of agile, impactful, and cost-effective solutions",
+            "Bachelor’s Degree with 7 years’ experience; Master’s Degree with 6 years’ experience’ PhD with 2 years’ experience"
+          ]
+        },
+        {
+          "title": "Benefits",
+          "items": [
+            "The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the time of this posting based on the job grade for this position",
+            "Individual compensation paid within this range will depend on many factors including geographic location, and we may ultimately pay more or less than the posted range",
+            "We offer a comprehensive package of benefits including paid time off (vacation, holidays, sick), medical/dental/vision insurance and 401(k) to eligible employees.​",
+            "The amount and availability of any bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law"
+          ]
+        },
+        {
+          "title": "Responsibilities",
+          "items": [
+            "Conceive, design and implement new business technology solutions that solve significant scientific or business problems through the integration, visualization, and analysis of large and complex data",
+            "Generate new proposals and lead those efforts",
+            "Investigate, identify, develop, and optimize new methods, algorithms, and technologies to derive novel, competitive insights from disparate data sources or drive productivity and efficiency gains throughout multiple business areas",
+            "Act as a lead data scientist in his/her area of expertise and critically evaluate relevant scientific and technological advances and integrate this knowledge into new business technology solutions",
+            "This position will be onsite in Lake County 3 days a week",
+            "Conceive, design and implement new business technology solutions that solve significant scientific or business problems through the integration, visualization, and analysis of large and complex data",
+            "Demonstrate the ability to resolve key project hurdles and assumptions by effectively utilizing available information and technical expertise",
+            "Demonstrate high proficiency across a wide range of technologies related to the storage, transfer, integration, visualization, and analysis of large and complex data sets",
+            "Highly autonomous and productive in performing activities, requiring only minimal direction from or interaction with supervisor",
+            "Seize opportunities to pursue relevant leads that are in line with the group’s strategy",
+            "Proactively seek out new information and technologies in the literature/public domain and incorporate into individual project(s) as well as the overall program",
+            "May mentor/supervise a team of one or more and guide and evaluate the performance of those individuals; is accountable for the effective performance of the team/individuals",
+            "A primary author of publications and presentations",
+            "Understand and adhere to corporate standards regarding applicable Corporate and Divisional Policies, including code of conduct, safety, GxP compliance, and data security"
+          ]
+        }
+      ],
+      "apply_options": [
+        {
+          "title": "Abbvie Careers",
+          "link": "https://careers.abbvie.com/en/job/senior-data-scientist-team-lead-hybrid-in-north-chicago-il-jid-20072?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Smart Recruiters Jobs",
+          "link": "https://jobs.smartrecruiters.com/AbbVie/3743990009996726-senior-data-scientist-team-lead-hybrid-?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com/job-listing/senior-scientist-data-ii-abbvie-JV_IC1128933_KO0,24_KE25,31.htm?jl=1009881931584&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://www.indeed.com/viewjob?jk=5da23a266a6abdd6&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://www.linkedin.com/jobs/view/senior-data-scientist-team-lead-hybrid-at-abbvie-4303128393?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Ladders",
+          "link": "https://www.theladders.com/job/senior-data-scientist-team-lead-hybrid-abbvie-north-chicago-il_84033719?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Talentify",
+          "link": "https://www.talentify.io/job/senior-data-scientist-team-lead-hybrid-north-chicago-illinois-us-abbvie-c0312b09-6547-4dea-9de1-2f66e5183732?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Job Abstracts",
+          "link": "https://jobabstracts.com/Job/Single/?id1=132584574&hash=152246046243208237116243122206213100102249233146144033110015084056204204064063079206044112186184243169214254028183209248192105189109101135221099223033210201135059213076048114103122164073014235&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBTY2llbnRpc3QgLSBUZWFtIExlYWQgKEh5YnJpZCkiLCJjb21wYW55X25hbWUiOiJBYmJWaWUiLCJhZGRyZXNzX2NpdHkiOiJOb3J0aCBDaGljYWdvLCBJTCIsImh0aWRvY2lkIjoiRDZzM2ZDbmxrTkUxV2pjLUFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSWpRbTl6ZEc5dUxDQk5ZWE56WVdOb2RYTmxkSFJ6TENCVmJtbDBaV1FnVTNSaGRHVnoiLCJobCI6ImVuIn0="
+    },
+    {
+      "title": "Data Scientist - Operations Research",
+      "company_name": "United Airlines",
+      "location": "Chicago, IL",
+      "via": "United Airlines Jobs",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=MqHpzeln7VONfo5fAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_y2LMQrCQBAAsc0TLGRr0ZwINqYSBVEEQbEOl3PJrZy7x-0WeYuvNYLNwAxM9ZlUzcGbh3sgZCM1WMI1Y_FGwgo3VPQlxLGepYO_CMNRpE84baJZ1q1zqqnu1cYt1EHeThg7GdxLOv2h1egL5uQN2_VmNdSZ-_nswWT4hB2VRIwKxLCPFHwvCzhdvo7mcN-dAAAA&shmds=v1_AdeF8KioDE9FaGXeQHx3yGIE_SSP3vsRAQ6W1TI7jf0C7PoVSQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=MqHpzeln7VONfo5fAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d02501a4858fd2abc6d2764c9ca16641447ce83529c774ce35d.png",
+      "extensions": [
+        "8 days ago",
+        "Full-time",
+        "Dental insurance",
+        "Paid time off",
+        "Health insurance"
+      ],
+      "detected_extensions": {
+        "posted_at": "8 days ago",
+        "schedule_type": "Full-time",
+        "dental_coverage": true,
+        "paid_time_off": true,
+        "health_insurance": true
+      },
+      "description": "Achieving our goals starts with supporting yours. Grow your career, access top-tier health and wellness benefits, build lasting connections with your team and our customers, and travel the world using our extensive route network.\n\nCome join us to create what’s next. Let’s define tomorrow, together.\n\nDescription\n\nUnited's Digital Technology team is comprised of many talented individuals all working together with cutting-edge technology to build the best airline in the history of aviation. Our team designs, develops and maintains massively scaling technology solutions brought to life with innovative architectures, data analytics, and digital solutions.\n\nJob overview and responsibilities\n\nProvides mathematical modeling and analysis services to support critical financial, operational, and/or strategic planning decisions and engages in supporting project teams in value added activities that generate practical solutions to complex business problems, explores new business alternatives, and drives improvement in business decisions\n• Develops the approach and methods to define and solve management problems through quantitative analysis and analytical models using operations research, machine learning, and structured programming languages\n• Identifies, researches, or solves large complex problems using big data and operations research and machine learning principles\n• Leverages understanding of the business process to identify and implement operations research solutions that will result in significant bottom-line contributions\n• Builds and develops operations research/optimization mathematical model applications, and provides client support leveraging operations research knowledge\n• Participates in model design, prototype, and model development for several efforts that occur simultaneously, and interfaces with product delivery groups\n• Raises concerns when scope of analysis may not align with time available and can choose an appropriate scope of analysis to conduct balancing ROI to time available\n• Designs analytic plan/develop hypotheses to test; understands limitations of analysis (what it can and cannot be used for)\n• Anticipates working team questions to data and approach\n• Identifies solution quality risks and on-time risks\n• Understands the business value, process, and expectations before focusing on choice of a technical solution\n• Understands the intuition behind the numbers (i.e. does it make sense?)\n• Provides on-going analytical services to client organizations\n• Communicates results to management and clients\n• Contributes deck content and builds the story for the deck with guidance to summarize findings\n• Develops and delivers presentations aligned with Ai standards\n• Speaks in a manner appropriate for working team and their level +1\n• Keeps informed about the latest analytical methods and research in the operations research and analytics fields\nQualifications\n\nWhat’s needed to succeed (Minimum Qualifications):\n• Masters in Operations Research or other related quantitative discipline involving quantitative analysis and application of advanced operations research principles\n• Coursework or work experience with mathematical programming techniques\n• Coursework or work experience in model prototyping through use of optimization toolkit(s) including CPLEX, AMPL, or OPL\n• Coursework or work experience with C, C++, Java, R, Python, or other structured programming language\n• Good business, technical, verbal/written communication, presentation and sales skills. Adaptability to changing business environment\n• Good interpersonal skills and ability to interact with clients\n• Proficient with MS Office\n• Successful completion of interview required to meet job qualifications\n• Must be legally authorized to work in the United States for any employer without sponsorship\n• Reliable, punctual attendance is an essential function of the position\n\nWhat will help you propel from the pack (Preferred Qualifications):\n• Minor in computer science and/or formal advanced computer science coursework preferred\n• 1+ years of professional experience in analytical field\n• 1+ years designing and programming/coding data structures for large-scale computer models\n• Experience with Julia programming language\n• Knowledge of United/industry data sources\n• Structured programming for large-scale computer models\n• Demonstrated ability to create business value\n\nThe base pay range for this role is $91,770.00 to $119,514.00.\nThe base salary range/hourly rate listed is dependent on job-related, factors such as experience, education, and skills. This position is also eligible for bonus and/or long-term incentive compensation awards.\n\nYou may be eligible for the following competitive benefits: medical, dental, vision, life, accident & disability, parental leave, employee assistance program, commuter, paid holidays, paid time off, 401(k) and flight privileges.\n\nUnited Airlines is an equal opportunity employer. United Airlines recruits, employs, trains, compensates and promotes regardless of race, religion, color, national origin, gender identity, sexual orientation, physical ability, age, veteran status and other protected status as required by applicable law. Equal Opportunity Employer - Minorities/Women/Veterans/Disabled/LGBT.\n\nWe will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform crucial job functions. Please contact JobAccommodations@united.com to request accommodation.",
+      "job_highlights": [
+        {
+          "title": "Qualifications",
+          "items": [
+            "Masters in Operations Research or other related quantitative discipline involving quantitative analysis and application of advanced operations research principles",
+            "Coursework or work experience with mathematical programming techniques",
+            "Coursework or work experience in model prototyping through use of optimization toolkit(s) including CPLEX, AMPL, or OPL",
+            "Coursework or work experience with C, C++, Java, R, Python, or other structured programming language",
+            "Good business, technical, verbal/written communication, presentation and sales skills",
+            "Adaptability to changing business environment",
+            "Good interpersonal skills and ability to interact with clients",
+            "Proficient with MS Office",
+            "Successful completion of interview required to meet job qualifications",
+            "Must be legally authorized to work in the United States for any employer without sponsorship",
+            "Reliable, punctual attendance is an essential function of the position"
+          ]
+        },
+        {
+          "title": "Benefits",
+          "items": [
+            "The base pay range for this role is $91,770.00 to $119,514.00",
+            "The base salary range/hourly rate listed is dependent on job-related, factors such as experience, education, and skills",
+            "This position is also eligible for bonus and/or long-term incentive compensation awards",
+            "You may be eligible for the following competitive benefits: medical, dental, vision, life, accident & disability, parental leave, employee assistance program, commuter, paid holidays, paid time off, 401(k) and flight privileges"
+          ]
+        },
+        {
+          "title": "Responsibilities",
+          "items": [
+            "Provides mathematical modeling and analysis services to support critical financial, operational, and/or strategic planning decisions and engages in supporting project teams in value added activities that generate practical solutions to complex business problems, explores new business alternatives, and drives improvement in business decisions",
+            "Develops the approach and methods to define and solve management problems through quantitative analysis and analytical models using operations research, machine learning, and structured programming languages",
+            "Identifies, researches, or solves large complex problems using big data and operations research and machine learning principles",
+            "Leverages understanding of the business process to identify and implement operations research solutions that will result in significant bottom-line contributions",
+            "Builds and develops operations research/optimization mathematical model applications, and provides client support leveraging operations research knowledge",
+            "Participates in model design, prototype, and model development for several efforts that occur simultaneously, and interfaces with product delivery groups",
+            "Raises concerns when scope of analysis may not align with time available and can choose an appropriate scope of analysis to conduct balancing ROI to time available",
+            "Designs analytic plan/develop hypotheses to test; understands limitations of analysis (what it can and cannot be used for)",
+            "Anticipates working team questions to data and approach",
+            "Identifies solution quality risks and on-time risks",
+            "Understands the business value, process, and expectations before focusing on choice of a technical solution",
+            "Understands the intuition behind the numbers (i.e. does it make sense?)",
+            "Provides on-going analytical services to client organizations",
+            "Communicates results to management and clients",
+            "Contributes deck content and builds the story for the deck with guidance to summarize findings",
+            "Develops and delivers presentations aligned with Ai standards",
+            "Speaks in a manner appropriate for working team and their level +1",
+            "Keeps informed about the latest analytical methods and research in the operations research and analytics fields"
+          ]
+        }
+      ],
+      "apply_options": [
+        {
+          "title": "United Airlines Jobs",
+          "link": "https://careers.united.com/us/en/job/WHQ00025453/Data-Scientist-Operations-Research?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://www.indeed.com/viewjob?jk=e256502d2bdec8a2&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com/job-listing/data-scientist-operations-research-united-airlines-JV_IC1128808_KO0,34_KE35,50.htm?jl=1009850161687&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "SimplyHired",
+          "link": "https://www.simplyhired.com/job/eixoZksQz8wwDCvSqll89_-UDHp03eR0GpLyie9qaLrTac_iCq8y-g?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LazyApply",
+          "link": "https://lazyapply.com/jobpreview/data-scientist-operations-research-united-airlines-inc-chicago-il_82933326?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "WhatJobs",
+          "link": "https://www.whatjobs.com/jobs/data-analysis?id=2211083491&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobcase",
+          "link": "https://www.jobcase.com/jobs/view/n/U-123768457024?jlsrc=3&utm_term=Data+Scientist+-+Operations+Research&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobs.weekday.works",
+          "link": "https://jobs.weekday.works/united-express-data-scientist---operations-research?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCAtIE9wZXJhdGlvbnMgUmVzZWFyY2giLCJjb21wYW55X25hbWUiOiJVbml0ZWQgQWlybGluZXMiLCJhZGRyZXNzX2NpdHkiOiJDaGljYWdvLCBJTCIsImh0aWRvY2lkIjoiTXFIcHplbG43Vk9OZm81ZkFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSWpRbTl6ZEc5dUxDQk5ZWE56WVdOb2RYTmxkSFJ6TENCVmJtbDBaV1FnVTNSaGRHVnoiLCJobCI6ImVuIn0="
+    },
+    {
+      "title": "Data Scientist - Supply Chain Optimization",
+      "company_name": "US Foods",
+      "location": "Rosemont, IL",
+      "via": "Join US Foods For Exceptional Career Opportunities - US Foods",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=nXqgylMD4E9O36l3AAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xWNQQrCMBBFcdsTiKtZizYiuNGVKIoiCBbXZRqHJpJmQmeE6lE8rXHz4fEe_OI7KrZ7VITKeorqRWEO1Sul8IadQx_hmtR3_oPqOWZ35gaEsLcOMh-Z20CTjVNNsjZGJJStaI5tabkzHKnhwTy5kf_U4rCnFFCpXq4WQ5liOx3fKzgwPwTy242FOo46g9PlBwMmg7qdAAAA&shmds=v1_AdeF8KgI3csa1gHgeQIa8DdADZPdfnMXBxMaBhp1uHf35fK0iQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=nXqgylMD4E9O36l3AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d029959bf4f82b99baf8c11aadc7f6c75e61878153d8c5f2037.png",
+      "extensions": [
+        "19 days ago",
+        "Full-time",
+        "Paid time off",
+        "Dental insurance",
+        "Health insurance"
+      ],
+      "detected_extensions": {
+        "posted_at": "19 days ago",
+        "schedule_type": "Full-time",
+        "paid_time_off": true,
+        "dental_coverage": true,
+        "health_insurance": true
+      },
+      "description": "ARE YOU A CURRENT US FOODS EMPLOYEE? PLEASE APPLY DIRECTLY THROUGH OUR INTERNAL WORKDAY CAREER SITE\n\nJoin Our Community of Food People!\n\nThe supply chain data science optimization role will support optimization initiatives through the development of forward-looking analytics, including data exploration, decision modeling, statistics, measurement sciences, and machine learning operations. The main responsibilities include, but are not limited to, developing and productionalizing customized optimization models that enhance supply chain replenishment by balancing a breadth of constraints, variables, and cost considerations. This role requires a deep analytical, technical, and complex problem-solving skill set with expertise in mathematical optimization, statistical analysis, and advanced modeling techniques.\n\nThe Data Scientist will collaborate with Decision & Data Scientists to translate business challenges into well-structured optimization or machine learning ML problems. Additionally, they will support foundational efforts such as data exploration, feature engineering, hypothesis testing, and baseline modeling, and play a key role in selecting and implementing the appropriate analytical approach.\n\nThis position is remote which means the work can be completed from anywhere in the United States except Hawaii or United States Territories.\n\nESSENTIAL DUTIES AND RESPONSIBILITIES\n\nAs a Data Scientist, you will be expected to:\n• Collaborate with Decision & Data Scientists in researching data sources, data cleansing, feature engineering, and baseline modeling\n• Independently lead the formulation and development of optimization and/or ML models\n• Design, implement, and refine mathematical programming models (e.g., Mixed-Integer Linear Programs) to solve large-scale, real-world supply chain problems\n• Own the delivery of milestones in the ML development lifecycle\n• Assist in delivering complete machine learning-based model solutions from inception to implementation and rollout\n• Mentor Associate Data Scientists in data science knowledge and their interactions with other stakeholders\n• Share responsibility for the entire code lifecycle\n• Read and independently navigate through extensive codebases with a focus on troubleshooting, debugging, and/or improvement\n• Contribute to coding standards and coding conventions and proactively participate in enforcing sound coding practices across the data science team\n• Create and maintain documentation of the ML models, data sources, and methodology.\n• Assist in the creation of feasibility documents\n• Proactively participate in the core team processes including R&D, recommending, and implementing process improvements or new methodologies\n• Share knowledge with other various teams and members by presentation at periodic internal team sessions/workshops\n\nSUPERVISION:\n• N/A\n\nRELATIONSHIPS\n• Internal: Associate Data Scientists, Sr Data Scientists.\n\nWORK ENVIRONMENT\n• Inside office\n• Internal Associate facing\n\nMINIMUM QUALIFICATIONS\n\nAs a Data Scientist supporting Supply Chain Optimization, you have:\n• A Master’s degree in data science/mathematics/CS/statistics or similar field plus 1+ years of experience OR Bachelor's degree and 3+ years of experience in data science\n• 1+ year of Optimization & Operations Research experience\n• 1+ years of supply chain analytics experience, preferably in order optimization, network optimization, inventory management, logistics, and/or replenishment\n• 1+ years of writing production-grade codes in scripting languages including Bash, Python, and SQL\n• 1+ years of experience writing production-grade codes in optimization modeling languages; Gurobi, Pyomo, PuLP, etc\n• Practical understanding of the following topics:\n• Classification, Regression, Clustering, Dimensionality reduction, Association rule learning, Bagging (e.g., Random Forests), Boosting (e.g., AdaBoost, Gradient Boosting), Neural Networks and Deep Learning, Model Evaluation and Metrics, Cross-validation, Hyperparameter Tuning, Optimization Algorithms, NLP and more\n• Effective written, verbal, and interpersonal communication skills, with the ability to work and communicate effectively with team members and cross-functional teams.\n• Working knowledge of Agile/SCRUM methodologies with 1-2 years of experience\n• At least 1+ years of working with a major cloud platform, creating ML models using frameworks from data exploration to deployment\n• Working knowledge in handling large datasets in a cloud environment\n• Working knowledge of how APIs work, CI/CD (Continuous Integration/Continuous Deployment)\n• Understanding of DevOps and MLOps principles\n• Proven independent ability to navigate through a data lake environment while creating training datasets or feature stores\n• Effective skills in creating, deploying, and troubleshooting containers in the context of ML modeling\n• 1+ years of experience with version control systems/concepts, such as Git, for tracking changes in machine learning projects\n• Ability to investigate/research ML frameworks/algorithms, datasets, and feature stores, and contribute to solving data science problems\n• Experience in collaborating and engaging with various cross-functional stakeholders\n\nCertifications/Training\n• N/A\n\nLicenses\n• N/A\n\nThis role is also eligible for Benefits for this role include annual bonus of up to 15% above base salary, long term incentive, health insurance, pre-tax spending accounts, retirement benefits, paid time off, short-term and long-term disability, employee stock purchase plan, and life insurance. To review available benefits, please click here: https://www.usfoods.com/careers/benefits.html.\n\nCompensation depends on relevant experience and/or education, specific skills, function, geographic location, and other factors as applicable by law (for example: state minimum wage thresholds). The expected base rate for this role is between\n$75,000 - $120,000\n• **EOE – Race/Color/Religion/Sex/Sexual Orientation/Gender Identity/National Origin/Age/Genetic Information/Protected Veteran/Disability Status***",
+      "job_highlights": [
+        {
+          "title": "Qualifications",
+          "items": [
+            "A Master’s degree in data science/mathematics/CS/statistics or similar field plus 1+ years of experience OR Bachelor's degree and 3+ years of experience in data science",
+            "1+ year of Optimization & Operations Research experience",
+            "1+ years of supply chain analytics experience, preferably in order optimization, network optimization, inventory management, logistics, and/or replenishment",
+            "1+ years of writing production-grade codes in scripting languages including Bash, Python, and SQL",
+            "1+ years of experience writing production-grade codes in optimization modeling languages; Gurobi, Pyomo, PuLP, etc",
+            "Practical understanding of the following topics:",
+            "Classification, Regression, Clustering, Dimensionality reduction, Association rule learning, Bagging (e.g., Random Forests), Boosting (e.g., AdaBoost, Gradient Boosting), Neural Networks and Deep Learning, Model Evaluation and Metrics, Cross-validation, Hyperparameter Tuning, Optimization Algorithms, NLP and more",
+            "Effective written, verbal, and interpersonal communication skills, with the ability to work and communicate effectively with team members and cross-functional teams",
+            "Working knowledge of Agile/SCRUM methodologies with 1-2 years of experience",
+            "At least 1+ years of working with a major cloud platform, creating ML models using frameworks from data exploration to deployment",
+            "Working knowledge in handling large datasets in a cloud environment",
+            "Working knowledge of how APIs work, CI/CD (Continuous Integration/Continuous Deployment)",
+            "Understanding of DevOps and MLOps principles",
+            "Proven independent ability to navigate through a data lake environment while creating training datasets or feature stores",
+            "Effective skills in creating, deploying, and troubleshooting containers in the context of ML modeling",
+            "1+ years of experience with version control systems/concepts, such as Git, for tracking changes in machine learning projects",
+            "Ability to investigate/research ML frameworks/algorithms, datasets, and feature stores, and contribute to solving data science problems",
+            "Experience in collaborating and engaging with various cross-functional stakeholders",
+            "N/A",
+            "**EOE – Race/Color/Religion/Sex/Sexual Orientation/Gender Identity/National Origin/Age/Genetic Information/Protected Veteran/Disability Status***"
+          ]
+        },
+        {
+          "title": "Benefits",
+          "items": [
+            "This role is also eligible for Benefits for this role include annual bonus of up to 15% above base salary, long term incentive, health insurance, pre-tax spending accounts, retirement benefits, paid time off, short-term and long-term disability, employee stock purchase plan, and life insurance",
+            "To review available benefits, please click here: https://www.usfoods.com/careers/benefits.html",
+            "Compensation depends on relevant experience and/or education, specific skills, function, geographic location, and other factors as applicable by law (for example: state minimum wage thresholds)",
+            "$75,000 - $120,000"
+          ]
+        },
+        {
+          "title": "Responsibilities",
+          "items": [
+            "The supply chain data science optimization role will support optimization initiatives through the development of forward-looking analytics, including data exploration, decision modeling, statistics, measurement sciences, and machine learning operations",
+            "The main responsibilities include, but are not limited to, developing and productionalizing customized optimization models that enhance supply chain replenishment by balancing a breadth of constraints, variables, and cost considerations",
+            "This role requires a deep analytical, technical, and complex problem-solving skill set with expertise in mathematical optimization, statistical analysis, and advanced modeling techniques",
+            "The Data Scientist will collaborate with Decision & Data Scientists to translate business challenges into well-structured optimization or machine learning ML problems",
+            "Additionally, they will support foundational efforts such as data exploration, feature engineering, hypothesis testing, and baseline modeling, and play a key role in selecting and implementing the appropriate analytical approach",
+            "This position is remote which means the work can be completed from anywhere in the United States except Hawaii or United States Territories",
+            "Collaborate with Decision & Data Scientists in researching data sources, data cleansing, feature engineering, and baseline modeling",
+            "Independently lead the formulation and development of optimization and/or ML models",
+            "Design, implement, and refine mathematical programming models (e.g., Mixed-Integer Linear Programs) to solve large-scale, real-world supply chain problems",
+            "Own the delivery of milestones in the ML development lifecycle",
+            "Assist in delivering complete machine learning-based model solutions from inception to implementation and rollout",
+            "Mentor Associate Data Scientists in data science knowledge and their interactions with other stakeholders",
+            "Share responsibility for the entire code lifecycle",
+            "Read and independently navigate through extensive codebases with a focus on troubleshooting, debugging, and/or improvement",
+            "Contribute to coding standards and coding conventions and proactively participate in enforcing sound coding practices across the data science team",
+            "Create and maintain documentation of the ML models, data sources, and methodology",
+            "Assist in the creation of feasibility documents",
+            "Proactively participate in the core team processes including R&D, recommending, and implementing process improvements or new methodologies",
+            "Share knowledge with other various teams and members by presentation at periodic internal team sessions/workshops",
+            "Internal Associate facing"
+          ]
+        }
+      ],
+      "apply_options": [
+        {
+          "title": "Join US Foods For Exceptional Career Opportunities - US Foods",
+          "link": "https://careers.usfoods.com/us/en/job/UFSUFAUSR269298EXTERNALENUS/Data-Scientist-Supply-Chain-Optimization?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "SimplyHired",
+          "link": "https://www.simplyhired.com/job/Om00YTvObv6wFQMFx5ItRFKMlydJHOHcH2M34nKPcNcWART2AhAsew?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Careers In Food",
+          "link": "https://m.careersinfood.com/illinois/data-scientist-supply-chain-optimization-job-1779151.htm?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://us.bebee.com/job/7a02e89417accee849e9fba5cd707879?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com/job-listing/data-scientist-supply-chain-optimization-us-foods-JV_IC1158097_KO0,40_KE41,49.htm?jl=1009800242529&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Teal",
+          "link": "https://www.tealhq.com/job/data-scientist-supply-chain-optimization_26d6bd69-8641-4170-b3f5-2533f757b362?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "WhatJobs",
+          "link": "https://www.whatjobs.com/jobs/data-analysis?id=2207049679&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://jooble.org/jdp/7973759935546186456?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCAtIFN1cHBseSBDaGFpbiBPcHRpbWl6YXRpb24iLCJjb21wYW55X25hbWUiOiJVUyBGb29kcyIsImFkZHJlc3NfY2l0eSI6IlJvc2Vtb250LCBJTCIsImh0aWRvY2lkIjoiblhxZ3lsTUQ0RTlPMzZsM0FBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSWpRbTl6ZEc5dUxDQk5ZWE56WVdOb2RYTmxkSFJ6TENCVmJtbDBaV1FnVTNSaGRHVnoiLCJobCI6ImVuIn0="
+    },
+    {
+      "title": "Senior Data Scientist",
+      "company_name": "Virta Health",
+      "location": "Hometown, IL",
+      "via": "Virta Health",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=Data+Scientist&htidocid=7kPaX1di1FboYoRQAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXNsQrCMBAAUFz7CeJws9RGBBddBau4FVzLJRxJJL0ruQP7C_61urz1NZ9V0w7EWSpc0BCGkIktq8EO7uJBCWtIIAxXkVhofU5ms56cUy1dVEPLoQsyOWHysriXeP0zasJKc0Gj8XDcL93Mcbt55vpLesJiCTJDLxOZvLmF2-MLoJJF4owAAAA&shmds=v1_AdeF8KhbSmxUET3aZ0cgSsl3hwSArR3e99fCB7MzQal6WUO9Sg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=Data+Scientist&htidocid=7kPaX1di1FboYoRQAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/68ff420d8c8a7eef7aa7fc44/images/54522962dfa78d022db8206c1e454a1d25ec40f7d5576db9033e00d8565d401a.jpeg",
+      "extensions": [
+        "2 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "2 days ago",
+        "schedule_type": "Full-time"
+      },
+      "description": "Senior Data Scientist\n\nVirta Health is pioneering a new standard of care for people to reclaim their lives. We are in the midst of a public health crisis: obesity rates are at an all-time high and over half of US adults have type 2 diabetes or prediabetes, and despite billions spent on new treatments, outcomes are largely worse. Virta reverses these diseases and delivers life-changing results by pairing individualized nutrition with ongoing care from a clinical support team. We have raised over $350 million from top-tier investors, and partner with the largest health plans, employers, and government organizations to help their employees and members restore their health and take back their lives.\n\nRole Overview\n\nThe Advanced Analytics & AI (AAA) team is accountable for both pioneering new classes of data that power our business, and ensuring that data is powerful, clear, correct and easy to use throughout the company. The team collaborates closely with the engineering, product development, commercial, and clinical teams to transform data into actionable insights that propel Virta's mission forward.\n\nAs a Senior Data Scientist on the AAA team, you will play a crucial role in shaping our data-driven decision making processes and in driving impactful insights that advance our mission. This role offers a unique blend of hands-on coding and strategic leadership, working closely in partnership with the Product Development group that supports adoption of our member-facing products. You will get a chance to work closely with stakeholders to create impactful data-driven reports and analyses that strengthen Virta’s value proposition.\n\nResponsibilities\n• Serve as data lead for the Adoption Squad:\n• Understand the product – strategy, goals, roadmap, users – deeply enough to identify high-impact, strategic opportunities and risks.\n• Use data to steer conversations: bring data-driven hypotheses, challenge assumptions, frame trade-offs, prioritize strategically.\n• Translate vague product hunches into sharp analytical questions, and design the right approach to answer them.\n• Be the source of truth for KPIs and product metrics: help define and monitor them, and identify trends and drivers.\n• Drive decision making with data: Prioritize analyses that meaningfully inform product decisions and change outcomes, reframe analysis requests that won’t do that into ones that will, and design and deliver the resulting analyses properly and rapidly.\n• Lead experimentation thoughtfully: guide the team on when and when not to experiment, help enable self-serve experimentation, and focus on frequent, small experiments to speed learning.\n• Identify where product strategy and ideas could be better, more easily, or more quickly implemented with the help of AI (ML or GenAI), and help enable this integration.\n• Show up as a collaborative leader, not simply a service provider, and help focus work on what matters most.\n• Work end-to-end to translate clinical, member, and claims data from our data warehouse into actionable recommendations: work with stakeholders to design reports and dashboards that answer real business questions, design the data flows to support these, and build the required data transformation pipelines.\n\nMust-Haves\n• Experience working at a digital health or similar startup, preferably during the growth phase, in order to function effectively in a fast-paced, rapidly changing environment.\n• 7+ years of experience in a Healthcare Analytics or Data Science role, working with large datasets and conducting statistical and quantitative modeling, melding analytics with strong programming, data mining, clustering and segmentation.\n• 5+ years of work experience working data science and visualization tools (SQL, R, and/or Python)\n• Advanced understanding of data storage, ETL frameworks, data transformation, and validation\n• Experience in building BI dashboards using tools such as Looker or Tableau\n• Ability to explain technology, techniques and approaches to others\n\nNice-to-Haves\n• Experience leading cross-functional efforts to build scalable systems and data pipelines, working with complex data structures\n• Understanding of Generative AI concepts and basic usage of GenAI tools (ChatGPT, Claude, etc.)\n• Experience building pipelines using dbt\n• Demonstrated project management experience\n\n90 Day Plan\n\nWithin your first 90 days at Virta, we expect you will do the following:\n• Familiarize yourself with the Advanced Analytics & AI team roles and responsibilities. Get a pulse on team structure, key stakeholders, and areas for opportunity with an eye towards scalability and standardization.\n• Integrate with the Adoption Squad to understand team dynamics, analyze key product features and data pipelines, and familiarize yourself with the Squad’s product roadmap\n• Analyze current member journey to understand Virta’s technology ecosystem\n• Meet cross-functional stakeholders to understand how their business needs align with Squad and Team goals\n• Identify at least 1 area of opportunity to leverage GenAI to increase team efficiency or improve our processes\n• Teach and inspire your team members through knowledge sharing, pair programming, and giving feedback during code reviews\n\nValues-driven culture\n\nVirta’s company values drive our culture, so you’ll do well if:\n• You put people first and take care of yourself, your peers, and our patients equally\n• You have a strong sense of ownership and take initiative while empowering others to do the same\n• You prioritize positive impact over busy work\n• You have no ego and understand that everyone has something to bring to the table regardless of experience\n• You appreciate transparency and promote trust and empowerment through open access of information\n• You are evidence-based and prioritize data and science over seniority or dogma\n• You take risks and rapidly iterate\n\nIs this role not quite what you're looking for? Join our Talent Community and follow us on Linkedin to stay connected!\n\nVirta has a location based compensation structure. Starting pay will be based on a number of factors and commensurate with qualifications & experience. For this role, the compensation range is $167,249 - $216,000. Information about Virta’s benefits is on our Careers page at: https://www.virtahealth.com/careers.\n\nAs part of your duties at Virta, you may come in contact with sensitive patient information that is governed by HIPAA. Throughout your career at Virta, you will be expected to follow Virta's security and privacy procedures to ensure our patients' information remains strictly confidential. Security and privacy training will be provided.\n\nAs a remote-first company, our team is spread across various locations with office hubs in Denver and San Francisco.\nClinical roles: We currently do not hire in the following states: AK, HI, RI\nCorporate roles: We currently do not hire in the following states: AK, AR, DE, HI, ME, MS, NM, OK, SD, VT, WI.\n\n#LI-remote",
+      "job_highlights": [
+        {
+          "title": "Qualifications",
+          "items": [
+            "Experience working at a digital health or similar startup, preferably during the growth phase, in order to function effectively in a fast-paced, rapidly changing environment",
+            "7+ years of experience in a Healthcare Analytics or Data Science role, working with large datasets and conducting statistical and quantitative modeling, melding analytics with strong programming, data mining, clustering and segmentation",
+            "5+ years of work experience working data science and visualization tools (SQL, R, and/or Python)",
+            "Advanced understanding of data storage, ETL frameworks, data transformation, and validation",
+            "Experience in building BI dashboards using tools such as Looker or Tableau",
+            "Ability to explain technology, techniques and approaches to others",
+            "Experience leading cross-functional efforts to build scalable systems and data pipelines, working with complex data structures",
+            "Understanding of Generative AI concepts and basic usage of GenAI tools (ChatGPT, Claude, etc.)",
+            "Experience building pipelines using dbt",
+            "Demonstrated project management experience",
+            "You have a strong sense of ownership and take initiative while empowering others to do the same",
+            "You prioritize positive impact over busy work",
+            "You have no ego and understand that everyone has something to bring to the table regardless of experience",
+            "You appreciate transparency and promote trust and empowerment through open access of information",
+            "You are evidence-based and prioritize data and science over seniority or dogma",
+            "You take risks and rapidly iterate"
+          ]
+        },
+        {
+          "title": "Benefits",
+          "items": [
+            "Starting pay will be based on a number of factors and commensurate with qualifications & experience",
+            "For this role, the compensation range is $167,249 - $216,000"
+          ]
+        },
+        {
+          "title": "Responsibilities",
+          "items": [
+            "As a Senior Data Scientist on the AAA team, you will play a crucial role in shaping our data-driven decision making processes and in driving impactful insights that advance our mission",
+            "You will get a chance to work closely with stakeholders to create impactful data-driven reports and analyses that strengthen Virta’s value proposition",
+            "Serve as data lead for the Adoption Squad:",
+            "Understand the product – strategy, goals, roadmap, users – deeply enough to identify high-impact, strategic opportunities and risks",
+            "Use data to steer conversations: bring data-driven hypotheses, challenge assumptions, frame trade-offs, prioritize strategically",
+            "Translate vague product hunches into sharp analytical questions, and design the right approach to answer them",
+            "Be the source of truth for KPIs and product metrics: help define and monitor them, and identify trends and drivers",
+            "Drive decision making with data: Prioritize analyses that meaningfully inform product decisions and change outcomes, reframe analysis requests that won’t do that into ones that will, and design and deliver the resulting analyses properly and rapidly",
+            "Lead experimentation thoughtfully: guide the team on when and when not to experiment, help enable self-serve experimentation, and focus on frequent, small experiments to speed learning",
+            "Identify where product strategy and ideas could be better, more easily, or more quickly implemented with the help of AI (ML or GenAI), and help enable this integration",
+            "Show up as a collaborative leader, not simply a service provider, and help focus work on what matters most",
+            "Work end-to-end to translate clinical, member, and claims data from our data warehouse into actionable recommendations: work with stakeholders to design reports and dashboards that answer real business questions, design the data flows to support these, and build the required data transformation pipelines",
+            "Familiarize yourself with the Advanced Analytics & AI team roles and responsibilities",
+            "Get a pulse on team structure, key stakeholders, and areas for opportunity with an eye towards scalability and standardization",
+            "Integrate with the Adoption Squad to understand team dynamics, analyze key product features and data pipelines, and familiarize yourself with the Squad’s product roadmap",
+            "Analyze current member journey to understand Virta’s technology ecosystem",
+            "Meet cross-functional stakeholders to understand how their business needs align with Squad and Team goals",
+            "Identify at least 1 area of opportunity to leverage GenAI to increase team efficiency or improve our processes",
+            "Teach and inspire your team members through knowledge sharing, pair programming, and giving feedback during code reviews"
+          ]
+        }
+      ],
+      "apply_options": [
+        {
+          "title": "Virta Health",
+          "link": "https://gfj.virtahealth.com/employment/senior-data-scientist-hometown-il-virta-health-6867a6b68bf3050c208489b0?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBTY2llbnRpc3QiLCJjb21wYW55X25hbWUiOiJWaXJ0YSBIZWFsdGgiLCJhZGRyZXNzX2NpdHkiOiJIb21ldG93biwgSUwiLCJodGlkb2NpZCI6IjdrUGFYMWRpMUZib1lvUlFBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lqUW05emRHOXVMQ0JOWVhOellXTm9kWE5sZEhSekxDQlZibWwwWldRZ1UzUmhkR1Z6IiwiaGwiOiJlbiJ9"
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkVvd0ZDc3dFUVV4cmRGOTJSVTVmTUVWcFFTMDJNVGhvY1Vwa2REVjZOR3h3U1hWak5rMTFNMjlmV1c0MVNYWlJka1J0TW1WNGIwRkRRMTl4TWtoclVVMXpVbkJOYjBKamJHOW9TVzR3T0RkdmVGcEZiRXh0WkZoelZHTTBOWEZsVWtwbU1VdzNUSGgwUlVwQ2RWQlFhREo0VFRZd1lYZFBaMFZzVjBoT1JrSTFWbTB0TFhKa2FqRm9XRVJWTVV4bVNFTkRkMmRhWVRSQ01IcFdNVmxCWVhWNGFXdEpXWHA0U1VSVGMzZ3hSRk01ZDA4M05rWkxkRFF3Vmt0M2Rqa3lhbXhYWjBweFIzQlFVMHhEU2tKcWJIbzVibmRyWm5oV2JEbE5ZME13V2xGSWFGRkNUVUozVTFOVFYyOUxhMjB6TTJaaFozRlhMV2hEWlVoNWQxQXlNRzlUYWsweVQyaFZMVWhpZW1Od05UTmlTRjk1TkdKS1FURmxiblEwU2xaRGNWRk9ibXhWY1ZkM1FYTllRekV3WTNSVFNUUm5OSGRHVEhCVmFtOVNTWEEyU1ZWak5qUkRkR0k1ZUhBeFNUZFJXa2h6YlhSa1NYQklPWHBPTjNwb0xWazVRVEpXWWtOZllWUlNXR05aY0hoaFdWWlFkekpSUWtoQ2NUWkhXV05xZVdkSFdsaERUVlJQWlVKR00xOVFjSHBaUlhselIxOTVaV0V0UW1nMGVYaHZURlJpUXpWWlNIRkVMV1E1VVUxc01VbE1OM2N4YW5wUFFVeGFURW8zVm5kUU0xOW1RM2xKUjJOcmMzSXlMWEY0WmtoRk56aGlWVzlFVVU1T1prNUJWbnBQWTBVd2EyaFdNbTV2ZDJGblpFVldSRVZ3VDBWUFlsWlBSbGhMWkRsaU4wNTRSVnBsUzFJeVFXbDVMVWxsWWt0SGRETmlkM2hJWmxWTE1YbEdUemN5VWpaM1YySlZhR1ZzVVROc1ZWRkdPVEJmT1c0d2Vrb3dTSGh2U25VM1lrcEtUMjlFVldkWlMxWmxSWEp3VUZwQkVoZEVhMHhmWVV4dU0wVTJNMlJ3ZEZGUU0xQkhZM0ZCUlJvaVFVWk5RVWRIY0dkeWRWRndXREZrWkZsdVIzcEpObWx4VmxscmFVRjBMVk5wUVEiLCJmY3YiOiIzIn0=",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&google_domain=google.com&hl=en&next_page_token=eyJmYyI6IkVvd0ZDc3dFUVV4cmRGOTJSVTVmTUVWcFFTMDJNVGhvY1Vwa2REVjZOR3h3U1hWak5rMTFNMjlmV1c0MVNYWlJka1J0TW1WNGIwRkRRMTl4TWtoclVVMXpVbkJOYjBKamJHOW9TVzR3T0RkdmVGcEZiRXh0WkZoelZHTTBOWEZsVWtwbU1VdzNUSGgwUlVwQ2RWQlFhREo0VFRZd1lYZFBaMFZzVjBoT1JrSTFWbTB0TFhKa2FqRm9XRVJWTVV4bVNFTkRkMmRhWVRSQ01IcFdNVmxCWVhWNGFXdEpXWHA0U1VSVGMzZ3hSRk01ZDA4M05rWkxkRFF3Vmt0M2Rqa3lhbXhYWjBweFIzQlFVMHhEU2tKcWJIbzVibmRyWm5oV2JEbE5ZME13V2xGSWFGRkNUVUozVTFOVFYyOUxhMjB6TTJaaFozRlhMV2hEWlVoNWQxQXlNRzlUYWsweVQyaFZMVWhpZW1Od05UTmlTRjk1TkdKS1FURmxiblEwU2xaRGNWRk9ibXhWY1ZkM1FYTllRekV3WTNSVFNUUm5OSGRHVEhCVmFtOVNTWEEyU1ZWak5qUkRkR0k1ZUhBeFNUZFJXa2h6YlhSa1NYQklPWHBPTjNwb0xWazVRVEpXWWtOZllWUlNXR05aY0hoaFdWWlFkekpSUWtoQ2NUWkhXV05xZVdkSFdsaERUVlJQWlVKR00xOVFjSHBaUlhselIxOTVaV0V0UW1nMGVYaHZURlJpUXpWWlNIRkVMV1E1VVUxc01VbE1OM2N4YW5wUFFVeGFURW8zVm5kUU0xOW1RM2xKUjJOcmMzSXlMWEY0WmtoRk56aGlWVzlFVVU1T1prNUJWbnBQWTBVd2EyaFdNbTV2ZDJGblpFVldSRVZ3VDBWUFlsWlBSbGhMWkRsaU4wNTRSVnBsUzFJeVFXbDVMVWxsWWt0SGRETmlkM2hJWmxWTE1YbEdUemN5VWpaM1YySlZhR1ZzVVROc1ZWRkdPVEJmT1c0d2Vrb3dTSGh2U25VM1lrcEtUMjlFVldkWlMxWmxSWEp3VUZwQkVoZEVhMHhmWVV4dU0wVTJNMlJ3ZEZGUU0xQkhZM0ZCUlJvaVFVWk5RVWRIY0dkeWRWRndXREZrWkZsdVIzcEpObWx4VmxscmFVRjBMVk5wUVEiLCJmY3YiOiIzIn0%3D&q=Data+Scientist&uule=w%2BCAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz"
+  }
+}

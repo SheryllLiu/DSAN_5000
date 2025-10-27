@@ -1,0 +1,23 @@
+{
+  "search_metadata": {
+    "id": "68ff335c5c262226eba1aeef",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/e6f4265bbbb9cdca/68ff335c5c262226eba1aeef.json",
+    "created_at": "2025-10-27 08:54:52 UTC",
+    "processed_at": "2025-10-27 08:54:52 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=machine+learning+engineer&uule=w+CAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz&hl=en&udm=8",
+    "raw_html_file": "https://serpapi.com/searches/e6f4265bbbb9cdca/68ff335c5c262226eba1aeef.html",
+    "total_time_taken": 1.33
+  },
+  "search_parameters": {
+    "q": "machine learning engineer",
+    "engine": "google_jobs",
+    "uule": "w+CAIQICIjQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVbml0ZWQgU3RhdGVz",
+    "google_domain": "google.com",
+    "hl": "en"
+  },
+  "search_information": {
+    "jobs_results_state": "Fully empty"
+  },
+  "error": "Google hasn't returned any results for this query."
+}
